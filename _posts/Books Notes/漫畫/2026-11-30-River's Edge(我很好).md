@@ -3,7 +3,7 @@ layout: post
 title: "River's Edge(我很好)"
 date: 2026-11-30
 category: "Books Notes｜漫畫"
-tags: []
+tags: [岡崎京子, 宝島社, 謝仲其, 臉譜出版, 漫畫, 日本文學, 青少年, 社會寫實]
 draft: false
 toc: true
 comments: true
@@ -12,12 +12,12 @@ published: true
 
 # River's Edge(我很好)
 
-- 作者:
-- 出版社:
-- 出版日期:
-- 譯者:
-- 譯版出版社:
-- 譯版出版日期:
+- 作者: 岡崎京子
+- 出版社: 宝島社
+- 出版日期: 1994
+- 譯者: 謝仲其
+- 譯版出版社: 臉譜
+- 譯版出版日期: 2025/08/26
 
 <img src="/assets/posts/Books Cover/River's_Edge(我很好).jpg" alt="" width="300">
 
