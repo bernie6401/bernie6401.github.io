@@ -793,6 +793,64 @@ printf 系列 function 的 format string 可控的惡意利用，也就是如果
 - DNS query randomization
 - 不使用不可信 DNS server
 
+### DNS Zone Transfer
+
+#### 背景知識
+
+DNS（Domain Name System）負責把網域名稱轉成 IP 位址。DNS 伺服器內部存著一個「zone file」，可以想像成一張大表格：
+
+```
+example.com.        A       93.184.216.34
+www.example.com.    A       93.184.216.34
+mail.example.com.   A       93.184.216.40
+ftp.example.com.    A       93.184.216.50
+internal.example.com. A     10.10.10.5
+admin.example.com.  A       10.10.10.100
+```
+
+記錄了這個 domain 底下所有子網域和對應的 IP。
+
+#### 什麼是 Zone Transfer
+
+現實中一個 domain 通常至少有一台 Primary（主要）和一台 Secondary（次要）DNS server 做備援。Secondary 需要從 Primary 把整張 zone file 複製過來保持同步，這個過程就叫 **Zone Transfer**。
+
+- **AXFR**：完整傳輸，把整張表全部複製
+- **IXFR**：增量傳輸，只複製有變動的部分
+
+在滲透測試中關心的是 **AXFR**。
+
+#### 為什麼對滲透測試重要
+
+正常情況下 Zone Transfer 應該只允許 Primary 和 Secondary 之間互傳。但如果管理員**沒有限制誰可以請求 Zone Transfer**，任何人都能發一個 AXFR 請求，一次拿到這個 domain 底下的**所有 DNS 記錄**——不用猜子網域，直接拿到完整地圖：哪些 server 存在、內部 IP、隱藏的子網域（`admin.example.com`、`vpn.example.com`、`dev.example.com`）。
+
+#### 實際操作
+
+```bash
+# 用 host：先找 name server，再嘗試 zone transfer
+host -t ns example.com
+host -l example.com ns1.example.com
+
+# 用 dig
+dig axfr example.com @ns1.example.com
+
+# 批次對所有 NS 嘗試
+for ns in $(host -t ns megacorpone.com | awk '{print $4}'); do
+    echo "Trying $ns..."
+    host -l megacorpone.com $ns
+done
+```
+
+Windows（nslookup）：
+
+```powershell
+nslookup
+> server ns1.example.com
+> set type=any
+> ls -d example.com
+```
+
+如果 zone transfer 失敗（現實中幾乎都會），就要回到暴力枚舉子網域（`gobuster dns`、`ffuf`、`dnsrecon`）。但在 OSCP lab 中出題者經常故意留一台 DNS server 允許 zone transfer，所以一定要試。
+
 ### DHCP Spoofing
 
 在同一個 LAN 中，攻擊者架設一個 假的 DHCP server。當 victim 連上網路時：`Victim → DHCP Discover`，攻擊者比真正 DHCP server 更快回應：`Attacker → DHCP Offer`，victim 就會接受 attacker 提供的設定。

@@ -37,6 +37,45 @@ date: 2024-02-07
   ```
 
   </details>
+
+  <details markdown="1">
+  <summary><span class="spoiler">Zone Transfer</span></summary>
+
+  ```bash
+  # 用 host
+  ## 第一步：先找出這個 domain 的 name server 是誰
+  $ host -t ns example.com
+  ## 輸出：example.com name server ns1.example.com.
+  ##       example.com name server ns2.example.com.
+  ## 第二步：對 name server 嘗試 zone transfer
+  $ host -l example.com ns1.example.com
+
+  # 用 dig
+  $ dig axfr example.com @ns1.example.com
+
+  # 用 nslookup
+  $ nslookup
+  > server ns1.example.com
+  > set type=any
+  > ls -d example.com
+
+  # OSCP 流程
+  ## 1. 找 name server
+  $ host -t ns megacorpone.com
+
+  ## 2. 對每一台 NS 嘗試 zone transfer
+  $ host -l megacorpone.com ns1.megacorpone.com
+  $ host -l megacorpone.com ns2.megacorpone.com
+  $ host -l megacorpone.com ns3.megacorpone.com
+
+  ## 3. 或者用 bash 一次跑完
+  $ for ns in $(host -t ns megacorpone.com | awk '{print $4}'); do
+      echo "Trying $ns..."
+      host -l megacorpone.com $ns
+  done
+  ```
+
+  </details>
   - [Whois](https://www.whois.com/whois) or [ipwhoisinfo](https://ipwhoisinfo.com/)
   - [DNS Lookup(從 Domain Name 看 IP)](https://www.whatismyip.com/dns-lookup/)
 
