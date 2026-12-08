@@ -134,4 +134,40 @@ $ sshpass -p CorrectHorseBatteryStaple ssh -o StrictHostKeyChecking=no -o UserKn
 bbf13c5c690fcd6d0a27591b20ca3391
 ```
 
-## 提權
+## Recon
+
+由於機器沒有 bash ，所以大部分的工具都不能用，不過他還有一個 80 Web 可以看
+
+- Directory Scanning
+
+  ```bash
+  $ dirsearch -u http://10.129.229.119 -r -w /usr/share/wordlists/dirb/common.txt -H "Authorization: Basic Ym9iOkNvcnJlY3RIb3JzZUJhdHRlcnlTdGFwbGU="
+
+  _|. _ _  _  _  _ _|_    v0.4.4
+  (_||| _) (/_(_|| (_| )
+
+  Extensions: php, asp, aspx, jsp, html, htm | HTTP method: GET | Threads: 25 | Wordlist size: 4613
+
+  Target: http://10.129.229.119/
+
+  [01:22:16] Scanning:
+  [01:22:22] 200 -    8KB - /agents
+  [01:22:29] 200 -    7KB - /deploy
+  [01:22:30] 200 -    8KB - /docs
+  [01:22:32] 200 -    5KB - /files
+  [01:22:49] 200 -    3KB - /settings
+  [01:22:51] 200 -    3KB - /status
+  [01:22:54] 200 -    6KB - /usage
+
+  Task Completed
+  ```
+
+- 實際查看 Status 會發現是在 docker 中並且版本是 `29.5.0` → 可以對應到 CVE-2026-41567
+
+  > 29.5.1 之前的 Docker 在解壓縮上傳的壓縮檔時，會用 daemon 權限（root）執行壓縮檔裡帶的解壓程式。
+
+  ![](/assets/posts/HackTheBox/DoubleTake-Web-Status.png)
+
+- 查看 /deploy 會發現有一個上傳頁面可以上傳壓縮檔 → 剛好對應前面提到的 CVE
+  ![](/assets/posts/HackTheBox/DoubleTake-Web-Deploy.png)
+- 從 container 逃到 host root
