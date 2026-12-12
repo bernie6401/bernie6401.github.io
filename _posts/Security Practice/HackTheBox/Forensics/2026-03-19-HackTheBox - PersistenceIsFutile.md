@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - PersistenceIsFutile"
 date: 2026-03-19
 category: "Security Practice｜HackTheBox｜Forensics"
-tags: []
+tags: [HackTheBox, CTF, Forensics]
 draft: false
 toc: true
 comments: true

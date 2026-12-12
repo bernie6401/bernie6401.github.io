@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Wingdata"
 date: 2026-03-26
 category: "Security Practice｜HackTheBox｜Linux Machines"
-tags: []
+tags: [HackTheBox, CTF, Linux]
 draft: false
 toc: true
 comments: true

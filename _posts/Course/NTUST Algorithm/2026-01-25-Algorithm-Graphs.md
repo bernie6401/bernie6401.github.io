@@ -3,7 +3,7 @@ layout: post
 title: "Algorithm-Graphs"
 date: 2026-01-25
 category: "Course｜NTUST Algorithm"
-tags: []
+tags: [NTUST, Algorithm]
 draft: false
 toc: true
 comments: true

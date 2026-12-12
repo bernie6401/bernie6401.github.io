@@ -3,16 +3,7 @@ layout: post
 title: "Ready Player One(一級玩家)"
 date: 2026-09-21
 category: "Books Notes｜科幻"
-tags:
-  [
-    Ernest ClineCrown Publishing Group,
-    郭寶蓮,
-    麥田出版,
-    歐美文學,
-    科幻,
-    虛擬實境,
-    反烏托邦,
-  ]
+tags: [Ernest Cline, Crown Publishing Group, 郭寶蓮, 麥田出版, 歐美文學, 科幻, 虛擬實境, 反烏托邦]
 draft: false
 toc: true
 comments: true

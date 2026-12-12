@@ -3,7 +3,7 @@ layout: post
 title: "Windows Context Menu Customization"
 date: 2026-02-24
 category: "Tutorial｜Others"
-tags: []
+tags: [Tutorial]
 draft: false
 toc: true
 comments: true

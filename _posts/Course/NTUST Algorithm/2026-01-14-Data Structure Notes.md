@@ -3,7 +3,7 @@ layout: post
 title: "Data Structure Notes"
 date: 2026-01-14
 category: "Course｜NTUST Algorithm"
-tags: []
+tags: [NTUST, Data Structure]
 draft: false
 toc: true
 comments: true

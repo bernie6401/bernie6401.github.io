@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - DoubleTake"
 date: 2026-11-26
 category: "Security Practice｜HackTheBox｜Linux Machines"
-tags: []
+tags: [HackTheBox, CTF, Linux]
 draft: false
 toc: true
 comments: true

@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Unclaimed"
 date: 2026-11-23
 category: "Security Practice｜HackTheBox｜Windows Machines"
-tags: []
+tags: [HackTheBox, CTF, Windows]
 draft: false
 toc: true
 comments: true

@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Debugme"
 date: 2026-03-20
 category: "Security Practice｜HackTheBox｜Reverse"
-tags: []
+tags: [HackTheBox, CTF, Reverse]
 draft: false
 toc: true
 comments: true

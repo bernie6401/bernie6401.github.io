@@ -3,7 +3,7 @@ layout: post
 title: "Algorithm-Greedy Algorithm"
 date: 2026-01-22
 category: "Course｜NTUST Algorithm"
-tags: []
+tags: [NTUST, Algorithm]
 draft: false
 toc: true
 comments: true

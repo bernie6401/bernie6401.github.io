@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - MonitorsFour"
 date: 2026-03-24
 category: "Security Practice｜HackTheBox｜Windows Machines"
-tags: []
+tags: [HackTheBox, CTF, Windows]
 draft: false
 toc: true
 comments: true

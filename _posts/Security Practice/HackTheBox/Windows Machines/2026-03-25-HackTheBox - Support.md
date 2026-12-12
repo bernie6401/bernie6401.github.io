@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Support"
 date: 2026-03-25
 category: "Security Practice｜HackTheBox｜Windows Machines"
-tags: []
+tags: [HackTheBox, CTF, Windows]
 draft: false
 toc: true
 comments: true

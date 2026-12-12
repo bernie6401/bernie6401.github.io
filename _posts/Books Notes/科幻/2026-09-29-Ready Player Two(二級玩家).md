@@ -3,8 +3,7 @@ layout: post
 title: "Ready Player Two(二級玩家)"
 date: 2026-09-29
 category: "Books Notes｜科幻"
-tags:
-  [
+tags: [
     Ernest Cline,
     Ballantine Books,
     黃鴻硯,

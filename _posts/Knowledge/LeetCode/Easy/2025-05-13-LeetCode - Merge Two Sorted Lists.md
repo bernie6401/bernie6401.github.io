@@ -3,7 +3,7 @@ layout: post
 title: "Merge Two Sorted Lists"
 date: 2025-05-13
 category: "Knowledge｜LeetCode｜Easy"
-tags: []
+tags: [LeetCode, Easy]
 draft: false
 toc: true
 comments: true

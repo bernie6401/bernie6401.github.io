@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Acknowledge the corn"
 date: 2026-03-31
 category: "Security Practice｜HackTheBox｜Forensics"
-tags: []
+tags: [HackTheBox, CTF, Forensics]
 draft: false
 toc: true
 comments: true

@@ -3,8 +3,7 @@ layout: post
 title: "La Distinction - Librement inspiré du livre de Pierre Bourdieu(區判：品味與美學的知識漫畫)"
 date: 2026-10-29
 category: "Books Notes｜非文學｜人文社科"
-tags:
-  [
+tags: [
     Tiphaine Rivière,
     Pierre Bourdieu,
     Delcourt,
