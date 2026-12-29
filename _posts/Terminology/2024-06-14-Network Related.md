@@ -92,20 +92,20 @@ date: 2024-06-14
 
 ## Socket
 這是根據[^socket1][^socket2]所得到的結論，我自己的理解是socket本身就是一種"網路中"Process之間互相通訊的"介面"，而websocket則是實踐這個介面的"協定"，或者說實踐出來的一種方法
-> ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLns0xTxSh_5JSboS3fbyfAwQVTCzd3YIbL5nDCfYQH4wWPW7ZbaOh7gsJ5wquyuX_Gcxj82ixLC0voY2MbYmOv0Lx_C6K-29lJB-VFZNG6x0Q0GBVbdiezOLPPFhsfXhUfNAyZt429eI/s320/222.png =200x)
+> <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLns0xTxSh_5JSboS3fbyfAwQVTCzd3YIbL5nDCfYQH4wWPW7ZbaOh7gsJ5wquyuX_Gcxj82ixLC0voY2MbYmOv0Lx_C6K-29lJB-VFZNG6x0Q0GBVbdiezOLPPFhsfXhUfNAyZt429eI/s320/222.png" width="200">
 > * Socket簡單來說，就是以前的TCP/IP，實現繁瑣且困難，後來有人封裝成一個簡易的介面來讓開發人員使用。現在也變成通訊的標準之一。
 > * Websocket，從字面上很容易就能理解。它是為了提升web通訊速度而被創造出來的一種「協議」，在七層模型中是屬於「應用層」它的原理是瀏覽器底層使用「socket」當作通訊介面，通訊協議才是採用它自身的「websocket協議」。可以想成，溝通的協議跟水管都裝在瀏覽器上。只要瀏覽器有支援，就可以使用這個協議透過web來跟伺服器做溝通。在前幾年可能會有很多瀏覽器不支援。但在現今，瀏覽器的版本都已經趨近成熟，大部分都支援websocket的協議。
 
 在[^socket1]有說明如何寫socket，以及更詳細的說明何為socket，有需要可以直接看內文的範例
-> ![](http://i.imgur.com/cqr4O2P.png =300x)
+> <img src="http://i.imgur.com/cqr4O2P.png" width="300">
 
 ## SAN
 資料來源: [使用 openssl 制作一個包含 SAN（Subject Alternative Name）的證書](https://www.z01.com/help/https/3173.shtml)
 > SAN(Subject Alternative Name) 是 SSL 標準 x509 中定義的一個擴展。使用了 SAN 字段的 SSL 證書，可以擴展此證書支持的域名，使得一個證書可以支持多個不同域名的解析。先來看一看 Google 是怎樣使用 SAN 證書的，下面是 Youtube 網站的證書信息：
 > ![6363260315098898213519066](/assets/posts/Network Related/rkY-awtBR.png)
 > 這里可以看到這張證書的 Common Name 字段是 \*.google.com，那麽為什麽這張證書卻能夠被 www.youtube.com 這個域名所使用呢。原因就是這是一張帶有 SAN 擴展的證書，下面是這張證書的 SAN 擴展信息：
-> ![6363260315666115456453456](/assets/posts/Network Related/H1DfTwYHA.png =300x)
-> ![6363260316281773611299520](/assets/posts/Network Related/SJmm6vKBA.png =300x)
+> <img src="/assets/posts/Network Related/H1DfTwYHA.png" width="300">
+> <img src="/assets/posts/Network Related/SJmm6vKBA.png" width="300">
 > 這里可以看到，這張證書的 Subject Alternative Name 段中列了一大串的域名，因此這張證書能夠被多個域名所使用。對於 Google 這種域名數量較多的公司來說，使用這種類型的證書能夠極大的簡化網站證書的管理。
 
 ## SNI

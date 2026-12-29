@@ -173,13 +173,13 @@ end function
 這個table在設計上有誤，他把360app和google play下面的底線標錯了，360app應該是包含前面的count和他底下的percentage，而圖片上包含的count是屬於google play，至於google paly包含的count則是360app和google play兩者相加的結果
 
 靜態分析的結果如下，總共有30/2213(1.36%)的App無法disassembly，並且有 457 個 （20.65%） 應用程式具有潛在的易受攻擊代碼，這些應用程式被認為具有潛在的證書驗證漏洞。
-![圖片](/assets/posts/Identifying vulnerabilities of SSL & TLS certificate verification in Android apps with static and dynamic analysis/rJFitdaHA.png=500x)
+<img src="/assets/posts/Identifying vulnerabilities of SSL & TLS certificate verification in Android apps with static and dynamic analysis/rJFitdaHA.png" width="500">
 作者把以上的結果和之前的工具AndroBugs, kingkong and appscan進行比較，結果如下，AndroBugs 在靜態檢測的檢測精度方面略優於DCDroid。但是，在沒有動態檢測的情況下，它會生成大量誤報。至於kingkong和appscan，DCDroid在靜態檢測的檢測精度方面更好。此外，他們無法檢測到 HostNameVerifier 漏洞。這兩個工具還包含許多誤報。因此，DCDroid 在靜態檢測階段並不是最好的。但是，DCDroid 的**主要優點是我們可以動態運行應用程式並刪除誤報**
-![圖片](/assets/posts/Identifying vulnerabilities of SSL & TLS certificate verification in Android apps with static and dynamic analysis/H1Rm6_prA.png =600x)
+<img src="/assets/posts/Identifying vulnerabilities of SSL & TLS certificate verification in Android apps with static and dynamic analysis/H1Rm6_prA.png" width="600">
 
 ### Dynamic Analysis
 在動態分析中，我們使用AndroidViewClient操作兩部 Android 智慧手機並運行應用程式。平均而言，每個應用程序花費 183 秒。動態檢測結果如表1所示。可以看出，來自 360app 和 Google Play 的 245 個應用被識別為存在證書驗證漏洞，占潛在漏洞代碼的 53.61%，佔所有應用的 11.07%。這表明我們數據集中有 11.07% 的應用存在證書驗證漏洞。從表中可以看出，360app中的證書驗證漏洞佔比為12.05%，Google Play中的證書驗證漏洞佔比為9.79%。360app中的易受攻擊的應用程式比Google Play中的應用程式更多。
-![圖片](/assets/posts/Identifying vulnerabilities of SSL & TLS certificate verification in Android apps with static and dynamic analysis/Sk8aK_TSA.png =600x)
+<img src="/assets/posts/Identifying vulnerabilities of SSL & TLS certificate verification in Android apps with static and dynamic analysis/Sk8aK_TSA.png" width="600">
 
 ## Discusion
 1. DCDroid這套工具是有效地，但仍存在局線性

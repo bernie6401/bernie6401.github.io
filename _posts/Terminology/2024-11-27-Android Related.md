@@ -137,7 +137,7 @@ date: 2024-11-27
     
     資料來源: [Deep Link教學 - 點擊網址開啟APP](https://codus.me/blog/app-musashi-deeplink.html)
     > 點擊網址開啟APP，就是 deep link，只要在APP上設定 url scheme即可。
-    > ![image-editor-GXBI2mtT2G157959888112324](/assets/posts/Android Related/BkMpvK7w0.jpg =200x)
+    > <img src="/assets/posts/Android Related/BkMpvK7w0.jpg" width="200">
 
     更準確的說，deeplink在做的事情是實現跨App之間的跳轉，資料來源: [Android App Links 設定心得筆記](https://louis383.medium.com/android-app-links-設定心得筆記-6bd8ab212297)
 

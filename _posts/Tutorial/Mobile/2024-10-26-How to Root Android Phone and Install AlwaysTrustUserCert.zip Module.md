@@ -120,7 +120,7 @@ date: 2024-10-26
     Finished. Total time: 0.176s
     ```
 8. 回到剛剛的HTCdev網頁後按下一步，在下面貼上剛剛得到的Token
-    ![圖片](/assets/posts/How to Root Android Phone and Install AlwaysTrustUserCert.zip Module/rJLL-boCT.png =300x)
+    <img src="/assets/posts/How to Root Android Phone and Install AlwaysTrustUserCert.zip Module/rJLL-boCT.png" width="300">
 9. 沒意外的話他會寄送一封mail到註冊時填寫的email
     ![圖片](/assets/posts/How to Root Android Phone and Install AlwaysTrustUserCert.zip Module/SyAqZ-jCp.png)
 10. 把寄送的檔案放到fastboot++同一個資料夾後，直接在fastboot++下command
