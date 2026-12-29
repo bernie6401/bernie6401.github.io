@@ -141,6 +141,82 @@ date: 2024-11-27
 
     更準確的說，deeplink在做的事情是實現跨App之間的跳轉，資料來源: [Android App Links 設定心得筆記](https://louis383.medium.com/android-app-links-設定心得筆記-6bd8ab212297)
 
+## Android 系統層級 / Root 相關
+
+* 什麼是 OEM Unlock（OEM 解鎖）？
+
+    OEM 是 Original Equipment Manufacturer（原始設備製造商）的縮寫，在 Android 中「OEM Unlock」指的是允許使用者解鎖 Bootloader 的一個開關。這個開關位於**開發者選項**中，預設是關閉的。開啟它本身不會改變手機任何東西，只是「允許」你在 fastboot 模式下執行解鎖 Bootloader 的指令。可以把它想成是一道安全閘門：手機廠商預設鎖住它，防止使用者不小心解鎖 Bootloader 導致安全風險。
+
+* 什麼是 Bootloader？
+
+    Bootloader 是手機開機時最先執行的一段程式，負責初始化硬體並載入作業系統核心（Kernel）。可以類比成電腦的 BIOS/UEFI。Android 手機的 Bootloader 預設是**鎖定（locked）**的，這代表它只會載入經過廠商簽名驗證的系統映像檔（image）。解鎖 Bootloader 後，手機就可以載入任何映像檔，包括被修改過的 boot image，這是 Root 的前提條件。
+    > 解鎖 Bootloader 會觸發 Factory Reset（恢復出廠設定），清除所有使用者資料，這是 Android 的安全機制，防止有人拿到別人的手機後解鎖 Bootloader 來繞過螢幕鎖定讀取資料。
+
+* 什麼是 Fastboot？
+
+    Fastboot 是 Android SDK Platform Tools 中的一個命令列工具，用來在手機處於 Bootloader 模式（也叫 fastboot 模式）時與手機通訊。在這個模式下，Android 系統尚未啟動，你可以透過 fastboot 指令來：
+    * 解鎖 / 重新鎖定 Bootloader（`fastboot flashing unlock` / `fastboot flashing lock`）
+    * 刷入（flash）映像檔到各個分割區（`fastboot flash <partition> <image>`）
+    * 重新啟動手機（`fastboot reboot`）
+    * 擦除分割區（`fastboot erase <partition>`）
+
+    進入 fastboot 模式的方法：關機後按住**電源鍵 + 音量下鍵**，或透過 ADB 執行 `adb reboot bootloader`。
+
+* 什麼是 Magisk？
+
+    [Magisk](https://github.com/topjohnwu/Magisk) 是目前 Android 上最主流的 Root 工具，由 topjohnwu（吳泓霖，台灣開發者）開發。與過去的 Root 工具（如 SuperSU）不同，Magisk 採用**「Systemless」（無系統修改）**的方式進行 Root，意思是它不直接修改 `/system` 分割區，而是在開機過程中透過修改 `boot.img` 或 `init_boot.img` 來掛載一個虛擬的覆蓋層，注入 root 權限。
+
+    Magisk 的主要功能：
+    * **Root 權限管理**：控制哪些 App 可以獲得 root 權限
+    * **Magisk 模組**：透過模組系統擴展功能，例如停用 OTA 更新、修改系統設定等
+    * **MagiskHide / DenyList**：對特定 App 隱藏 root 狀態，讓銀行 App、Google Pay 等能正常使用
+    * **Zygisk**：Magisk 的 Zygote 注入框架（見下方說明）
+
+* 什麼是 Zygisk？
+
+    Zygisk 是 Magisk 內建的一個功能，名稱來自「Zygote + Magisk」。Zygote 是 Android 系統中負責啟動所有 App 程序的核心程序（所有 App 都是從 Zygote fork 出來的）。Zygisk 讓 Magisk 的程式碼注入到 Zygote 程序中運行，這樣 Magisk 模組就可以在每個 App 啟動時執行自訂的程式碼。
+
+    最常見的用途是搭配 **DenyList** 來對特定 App 隱藏 Root 狀態，例如讓銀行 App 認為手機沒有被 Root，從而正常運作。另外也常搭配 **Play Integrity Fix** 模組來通過 Google 的裝置完整性驗證。
+
+* 什麼是 Boot Image（boot.img / init_boot.img）？
+
+    Boot Image 是 Android 系統的核心映像檔，包含 Linux Kernel 和 Ramdisk（初始記憶體磁碟）。手機開機時 Bootloader 會載入 Boot Image 來啟動作業系統。
+
+    * **`boot.img`**：傳統的 Boot Image，在較舊的 Android 版本中使用
+    * **`init_boot.img`**：從 Android 13 開始，採用 GKI（Generic Kernel Image）架構的裝置會將 Ramdisk 拆分到 `init_boot.img` 中。Pixel 7 系列及之後的裝置使用的就是 `init_boot.img`
+
+    Root 的原理就是用 Magisk 修補（patch）這個映像檔，在 Ramdisk 中注入 Magisk 的程式碼，然後刷入手機。開機時 Magisk 的程式碼就會隨著系統啟動一起執行，提供 root 權限。
+
+* 什麼是 A/B Partition（A/B 分割區）？
+
+    現代 Android 裝置（包括 Pixel 系列）採用 A/B 分割區架構，意思是系統有兩套完整的分割區（slot_a 和 slot_b）。平時系統從其中一個 slot 開機（例如 slot_a），當 OTA 更新時，新的系統映像會寫入另一個 slot（slot_b），更新完成後重開機切換到新的 slot。這樣的好處是：
+    * 更新過程中如果出錯，可以回退到舊的 slot
+    * 更新可以在背景執行，不需要顯示「正在安裝更新」的畫面
+
+    但對 Root 使用者來說需要注意：**OTA 更新會覆蓋另一個 slot 的 init_boot，如果更新後切換到沒有被 Magisk 修補的 slot，就會失去 root 權限。**
+
+* 什麼是 Factory Image（原廠映像）？
+
+    Factory Image 是手機廠商提供的完整系統映像檔，包含 Bootloader、Radio（基頻韌體）、和所有系統分割區的映像。Google 為 Pixel 系列提供官方的 Factory Image 下載頁面。用途包括：
+    * 從 Factory Image 中提取 `init_boot.img` 供 Magisk 修補
+    * 當手機出問題時可以完整刷回原廠狀態
+    * 手動升級系統版本
+
+    > 重要：提取 `init_boot.img` 時必須確保 Factory Image 的 Build ID 與手機目前的系統版本**完全一致**，否則刷入不匹配的映像可能導致無法開機。
+
+* 什麼是 Verified Boot（驗證開機）？
+
+    Android Verified Boot（AVB）是 Android 的安全機制，確保手機開機時載入的所有軟體都是可信的、未被竄改的。它會在開機過程中驗證 Bootloader → Kernel → System 的完整性鏈。
+
+    * **Locked Bootloader**：Verified Boot 完全生效，只能載入廠商簽名的映像
+    * **Unlocked Bootloader**：Verified Boot 被停用，開機時會顯示黃色警告畫面（"Your device has been unlocked"），但允許載入任意映像
+
+* 什麼是 SafetyNet / Play Integrity？
+
+    這是 Google 提供的裝置完整性驗證 API，讓 App 開發者可以檢查使用者的裝置是否安全（沒有被 Root、沒有解鎖 Bootloader、沒有運行自訂 ROM 等）。SafetyNet 是舊版名稱，已被 Play Integrity API 取代。
+
+    許多銀行 App、支付 App（如 Google Pay）、遊戲（防作弊）會使用這個 API，如果偵測到裝置被 Root 就會拒絕運行。Magisk 的 Zygisk + DenyList + Play Integrity Fix 模組就是用來繞過這個檢測的。
+
 ## Android Framework
 ### React-Native 檔案結構與說明
 ```bash
