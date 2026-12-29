@@ -129,22 +129,22 @@ $ frida -U -l ssl_pinning_bypass.js -f com.example.target_app
 
 # How to use ZAP as Proxy?
 * 根據[^zap-turorial]我大概知道怎麼使用，我們通常會使用zap的command line形式進行操作，詳細的參數可以參考[Official Document](https://www.zaproxy.org/docs/desktop/cmdline/)，另外我看ZAP如果要當作Proxy的角色會需要用到ROOT CA憑證，所以如果單純用之前的教學文章會不知到在哪裡產生憑證，他已經移動到Network底下了
-![image](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/B11DaMnpT.png =400x)
+![image](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/B11DaMnpT.png)
 
 * 目前我把Proxy架好了，看的是[這篇教學文章-OWASP ZAP操作手冊](https://hackmd.io/@ZLgd0D1pQcyasZhkkWKG4g/HyFZFPDQu)，講的非常詳細
     1. 在Firefox中搜尋憑證或是cert，直接安裝在ZAP產生的憑證檔案
     2. 在Firefox的setting中搜尋Proxy
-        ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/HJ4NI5Aap.png =400x)
+        ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/HJ4NI5Aap.png)
     2. 設定成如下
-        ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/HJoGB9CTa.png =400x)
+        ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/HJoGB9CTa.png)
     只要ZAP有打開，就可以連線出去，但如果Proxy已經setup，卻沒有打開ZAP會通不到外面喔
 
 ## 補充
 1. 如果上述的步驟已經執行完但Proxy只能攔截到GET Method的封包，就代表憑證爛掉了，和在手機上一樣，但手機會出現這個問題還有可能是SSL Pinning，網頁端只需要重新安裝ZAP Generate的新憑證就好
 2. 如果設定Firefox的Proxy時，是設定成`使用系統Proxy設定`，那就要在電腦的設定中，更改Proxy的config
-    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/HJ6STMP1R.png =400x)
+    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/HJ6STMP1R.png)
     這樣的話ZAP也可以正常運作，但是就不會出現ZAP特定的畫面(功能)
-    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/ByAxAfPyA.png =400x)
+    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/ByAxAfPyA.png)
     只有設定成`手動設定Proxy`才會出現，否則會變成連線不上的畫面
     ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/B1vHRzPJ0.png)
 
@@ -242,7 +242,7 @@ $ frida -U -l ssl_pinning_bypass.js -f com.example.target_app
 
 ## 實際攔截前
 1. 打開的Burp Suite一定要把Bind to address改成All interfaces
-    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/B1HBnVVPR.png =400x)
+    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/B1HBnVVPR.png)
 2. 設定手機端的網路Proxy
     
     這一部分就跟ZAP當初設定的時候一模一樣，當然也是可以像教學影片那樣用CLI的方式處理
@@ -407,7 +407,7 @@ $ frida -U -l ssl_pinning_bypass.js -f com.example.target_app
 5. 攔截流量
     
     此時一切幾乎準備就緒，但有個小問題，如果按照前面的command，會一直出現以下問題
-    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/r1Huu44PA.png =400x)
+    ![圖片](/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/r1Huu44PA.png)
     根據[Stackoverflow](https://stackoverflow.com/questions/52068746/mitmproxy-client-connection-killed-by-block-global)的說明，我們可以加上set參數
     ```bash
     $ mitmweb --set block_global=false --set view
