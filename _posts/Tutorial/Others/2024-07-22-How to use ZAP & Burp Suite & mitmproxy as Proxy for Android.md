@@ -319,15 +319,13 @@ $ frida -U -l ssl_pinning_bypass.js -f com.example.target_app
 
 ## 對比
 ### 沒有使用Frida的時候
-會得到以下截圖
-<img src="/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/Bk7aFN37R.png" width="200">
-並且Burp Suite沒有得到任何關於instagram的封包
+Burp Suite沒有得到任何關於instagram的封包
 
 ### 有使用Frida的時候
 例如我在前面的登入介面輸入一些東西，可以在封包紀錄中找到我輸入的Username和Password
-<img src="/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/H1-tlBhXR.png" width="200">
+
 可以在傳輸的封包中找到這個json parameter body，而我輸入的Username: testqqqqqqwwwwww也的確在其中
-<img src="/assets/posts/How-to-use-ZAP-&-Burp-Suite-&-mitmproxy-as-Proxy-for-Android/SygolHnm0.png" width="400">
+
 ```json
 {
   "client_input_params": {
