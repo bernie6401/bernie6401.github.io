@@ -281,6 +281,15 @@ sidebar:
 #links:
 #Title: http://example.com/
 
+# Pinned Posts (max 5, shown at top of homepage with 📌 icon)
+# Use the exact post title, e.g.:
+#   - "NTU CNS Final Project Proposal"
+#   - "How to Build a Blog"
+pinned_posts: [
+  "Pentest-Windows Cheat Sheet",
+  "Web-Cheat-Sheet"
+]
+
 # ---------------------------------------------------------------
 # Post Settings
 # ---------------------------------------------------------------

@@ -326,3 +326,369 @@ $custom-sidebar-text-dim: #7d828c;
     color: #2e9e6b;
     font-weight: 600;
 }
+
+// =====================================================
+// Dark Mode (follows OS prefers-color-scheme)
+// =====================================================
+@media (prefers-color-scheme: dark) {
+  // --- Core colors ---
+  body {
+    color: #cdd6f4;
+    background: #1e1e2e;
+  }
+
+  ::selection {
+    background: #585b70;
+    color: #cdd6f4;
+  }
+
+  // --- Links ---
+  a {
+    color: #89b4fa;
+    border-bottom-color: #585b70;
+
+    &:hover {
+      color: #b4befe;
+      border-bottom-color: #89b4fa;
+    }
+  }
+
+  // --- Headband ---
+  .headband {
+    background: #cba6f7;
+  }
+
+  // --- Header & Footer ---
+  .header,
+  .footer {
+    background: #181825 !important;
+  }
+
+  .header {
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+  }
+
+  // Mist scheme header background override
+  .header-inner {
+    background: transparent;
+  }
+
+  // Site title
+  .site-title {
+    color: #cdd6f4;
+  }
+
+  .brand {
+    color: #cdd6f4 !important;
+    &:hover { color: #b4befe !important; }
+  }
+
+  // Logo lines
+  .logo-line-before i,
+  .logo-line-after i {
+    background: #585b70;
+  }
+
+  // --- Menu ---
+  .menu {
+    background: transparent;
+
+    .menu-item a {
+      color: #bac2de;
+      border-bottom-color: transparent;
+
+      &:hover {
+        color: #cdd6f4;
+        border-bottom-color: #89b4fa;
+      }
+    }
+
+    .menu-item-active a {
+      color: #cdd6f4;
+      border-bottom-color: #89b4fa;
+    }
+  }
+
+  // --- Content area ---
+  .content-wrap {
+    background: transparent;
+  }
+
+  .content {
+    background: transparent;
+  }
+
+  .main-inner {
+    background: transparent;
+  }
+
+  // --- Posts ---
+  .post-title a,
+  .post-title-link {
+    color: #cdd6f4 !important;
+    border-bottom-color: transparent;
+
+    &:hover {
+      color: #89b4fa !important;
+    }
+  }
+
+  .post-meta,
+  .post-meta span,
+  .post-meta a {
+    color: #a6adc8 !important;
+  }
+
+  .post-body {
+    color: #cdd6f4;
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #cdd6f4;
+    }
+
+    strong {
+      color: #f5e0dc;
+    }
+
+    blockquote {
+      color: #a6adc8;
+      border-left-color: #585b70;
+    }
+  }
+
+  .post-eof {
+    background: #313244;
+  }
+
+  // Post copyright
+  .post-copyright {
+    background: #181825 !important;
+    border-left-color: #f38ba8 !important;
+    color: #a6adc8;
+
+    a { color: #89b4fa; }
+  }
+
+  // --- Buttons ---
+  .btn {
+    background: #313244;
+    color: #cdd6f4;
+    border-color: #45475a;
+
+    &:hover {
+      background: #45475a;
+      color: #cdd6f4;
+      border-color: #585b70;
+    }
+  }
+
+  // --- Inline code ---
+  code {
+    background: #313244;
+    color: #f38ba8;
+  }
+
+  // Code blocks (highlight theme is already dark "night eighties", just tweak container)
+  .highlight,
+  figure.highlight {
+    background: #1e1e2e;
+    border: 1px solid #313244;
+  }
+
+  // --- Tables ---
+  table {
+    border-color: #45475a;
+
+    th {
+      background: #313244;
+      color: #cdd6f4;
+    }
+
+    td {
+      border-color: #45475a;
+      color: #cdd6f4;
+    }
+
+    tr:nth-child(odd) {
+      background: #242436;
+    }
+
+    tr:nth-child(even) {
+      background: #1e1e2e;
+    }
+
+    tr:hover {
+      background: #313244;
+    }
+  }
+
+  // --- HR ---
+  hr {
+    background-color: #45475a;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      #1e1e2e,
+      #1e1e2e 4px,
+      transparent 4px,
+      transparent 8px
+    );
+  }
+
+  // --- Pagination ---
+  .pagination {
+    border-top-color: #45475a;
+
+    .prev, .next, .page-number {
+      color: #a6adc8;
+      border-color: #45475a;
+
+      &:hover {
+        color: #cdd6f4;
+        border-color: #89b4fa;
+      }
+    }
+
+    .page-number.current {
+      background: #585b70;
+      color: #cdd6f4;
+      border-color: #585b70;
+    }
+  }
+
+  // --- Sidebar (NexT default sidebar, not custom) ---
+  .sidebar {
+    background: #181825;
+    border-color: #313244;
+  }
+
+  .sidebar-nav li {
+    color: #cdd6f4;
+
+    &:hover { background: #313244; }
+
+    &.sidebar-nav-active {
+      color: #89b4fa;
+      border-bottom-color: #89b4fa;
+    }
+  }
+
+  .sidebar-toggle {
+    background: #313244;
+    color: #cdd6f4;
+
+    &:hover { background: #45475a; }
+  }
+
+  // --- Back to top ---
+  .back-to-top {
+    background: #313244;
+    color: #cdd6f4;
+  }
+
+  // --- Footer ---
+  .footer-inner {
+    color: #a6adc8;
+
+    a { color: #89b4fa; }
+  }
+
+  .footer .powered-by,
+  .footer .theme-info {
+    color: #6c7086;
+  }
+
+  // --- Search popup ---
+  .local-search-popup {
+    background: #1e1e2e;
+    color: #cdd6f4;
+
+    .local-search-header {
+      background: #181825;
+    }
+
+    .local-search-input-wrapper input {
+      color: #cdd6f4;
+      background: transparent;
+    }
+
+    .search-icon,
+    .popup-btn-close {
+      color: #a6adc8;
+      border-left-color: #45475a;
+    }
+
+    p.search-result {
+      border-bottom-color: #45475a;
+    }
+
+    a {
+      color: #89b4fa;
+    }
+
+    #no-result {
+      color: #585b70;
+    }
+
+    .search-keyword {
+      color: #f38ba8;
+      border-bottom-color: #f38ba8;
+    }
+  }
+
+  // --- Post navigation ---
+  .post-nav-item a {
+    color: #89b4fa !important;
+    border-bottom: none;
+
+    &:hover { color: #b4befe !important; }
+  }
+
+  .post-nav-divider {
+    background: #45475a;
+  }
+
+  // --- Tags ---
+  .post-tags a {
+    color: #a6adc8 !important;
+    border-bottom: 1px solid #45475a;
+
+    &:hover {
+      color: #89b4fa !important;
+      border-bottom-color: #89b4fa;
+    }
+  }
+
+  // --- Spoiler / details block (post body) ---
+  .post-body details {
+    background-color: rgba(166, 227, 161, 0.08);
+    border-left-color: rgba(166, 227, 161, 0.4);
+
+    > summary {
+      &:hover { background-color: rgba(166, 227, 161, 0.12); }
+    }
+  }
+
+  .post-body details > summary .spoiler {
+    border-color: rgba(166, 227, 161, 0.4);
+    background-color: rgba(166, 227, 161, 0.1);
+    color: #a6e3a1;
+  }
+
+  // --- Disqus (force dark) ---
+  #disqus_thread {
+    color-scheme: dark;
+  }
+
+  // --- Images: slightly reduce brightness to reduce glare ---
+  .post-body img {
+    opacity: 0.92;
+    transition: opacity 0.2s;
+
+    &:hover { opacity: 1; }
+  }
+
+  // --- Pin icon color ---
+  .post-sticky-flag {
+    color: #f9e2af;
+  }
+}

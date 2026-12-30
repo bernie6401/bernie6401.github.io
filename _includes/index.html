@@ -2,9 +2,41 @@
 {% if site.paginate > 0 %}{% assign posts = paginator.posts %}{% endif %}
 
 <section id="posts" class="posts-expand">
+  {% comment %} Show pinned posts at top of page 1 only {% endcomment %}
+  {% assign is_first_page = true %}
+  {% if paginator.page and paginator.page > 1 %}
+    {% assign is_first_page = false %}
+  {% endif %}
+
+  {% if is_first_page and site.pinned_posts and site.pinned_posts.size > 0 %}
+    {% for pinned_title in site.pinned_posts %}
+      {% for p in site.posts %}
+        {% if p.title == pinned_title %}
+          {% assign post = p %}
+          {% assign is_index = true %}
+          {% assign is_pinned = true %}
+          {% include _macro/post.html %}
+          {% assign is_pinned = false %}
+          {% break %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endif %}
+
   {% for post in posts %}
-    {% assign is_index = true %}
-    {% include _macro/post.html %}
+    {% assign skip_post = false %}
+    {% if is_first_page and site.pinned_posts %}
+      {% for pinned_title in site.pinned_posts %}
+        {% if post.title == pinned_title %}
+          {% assign skip_post = true %}
+          {% break %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+    {% unless skip_post %}
+      {% assign is_index = true %}
+      {% include _macro/post.html %}
+    {% endunless %}
   {% endfor %}
 </section>
 

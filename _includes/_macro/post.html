@@ -43,7 +43,11 @@
               </a>
             {% else %}
             {% if is_index %}
-                {% if post.sticky > 0 %}
+                {% if is_pinned %}
+                  <span class="post-sticky-flag" title="Pinned">
+                    <i class="fa fa-thumb-tack"></i>
+                  </span>
+                {% elsif post.sticky > 0 %}
                   <span class="post-sticky-flag" title="{{ __.post.sticky }}">
                     <i class="fa fa-thumb-tack"></i>
                   </span>
