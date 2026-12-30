@@ -107,6 +107,29 @@
       }
     }
 
+    function remapTagCloud() {
+      var tags = document.querySelectorAll('.tag-cloud-tags a[style*="color"]');
+      if (!tags.length) return;
+      var isDark = getEffectiveTheme() === 'dark';
+      tags.forEach(function(a) {
+        var m = a.getAttribute('style').match(/color:\s*rgb\((\d+),(\d+),(\d+)\)/);
+        if (!m) return;
+        var r = parseInt(m[1]), g = parseInt(m[2]), b = parseInt(m[3]);
+        if (isDark) {
+          // Store original if not stored
+          if (!a.dataset.origColor) a.dataset.origColor = r + ',' + g + ',' + b;
+          // Invert: dark(91) → bright(214), light(204) → dim(108)
+          var nr = 255 - r, ng = 255 - g, nb = 255 - b;
+          // Shift towards Catppuccin palette (slightly blue-tinted)
+          nb = Math.min(255, nb + 20);
+          a.style.color = 'rgb(' + nr + ',' + ng + ',' + nb + ')';
+        } else if (a.dataset.origColor) {
+          var orig = a.dataset.origColor.split(',');
+          a.style.color = 'rgb(' + orig[0] + ',' + orig[1] + ',' + orig[2] + ')';
+        }
+      });
+    }
+
     toggle.addEventListener('click', function(e) {
       e.preventDefault();
       var current = getEffectiveTheme();
@@ -114,12 +137,17 @@
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('theme', next);
       updateIcon();
+      remapTagCloud();
     });
 
     updateIcon();
+    remapTagCloud();
 
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function() {
-      if (!localStorage.getItem('theme')) updateIcon();
+      if (!localStorage.getItem('theme')) {
+        updateIcon();
+        remapTagCloud();
+      }
     });
   })();
   </script>
