@@ -790,6 +790,17 @@ $custom-sidebar-text-dim: #7d828c;
     color: #a6adc8;
     &:hover { color: #f9e2af; }
   }
+
+  // --- Inline highlight fix (yellow/bright bg unreadable in dark mode) ---
+  span[style*="background-color: yellow"],
+  span[style*="background-color:yellow"] {
+    background-color: #e2b714 !important;
+    color: #1e1e2e !important;
+  }
+  mark {
+    background-color: #e2b714 !important;
+    color: #1e1e2e !important;
+  }
 }
 
 // Apply dark theme via data attribute (manual toggle)
