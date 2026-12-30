@@ -791,6 +791,21 @@ $custom-sidebar-text-dim: #7d828c;
     &:hover { color: #f9e2af; }
   }
 
+  // --- Category tree ---
+  .category-tree-list .category-tree-list {
+    border-left-color: #45475a;
+  }
+  .category-tree-label { color: #cdd6f4; }
+  .category-tree-toggle { color: #6c7086; }
+
+  // --- Share buttons ---
+  .post-share { border-top-color: #45475a; }
+
+  // --- 404 page ---
+  .error-404 {
+    .error-hint { background: #313244; color: #bac2de; }
+  }
+
   // --- Inline highlight fix (yellow/bright bg unreadable in dark mode) ---
   span[style*="background-color: yellow"],
   span[style*="background-color:yellow"] {
@@ -812,5 +827,161 @@ $custom-sidebar-text-dim: #7d828c;
 @media (prefers-color-scheme: dark) {
   html:not([data-theme="light"]) {
     @include dark-theme;
+  }
+}
+
+// =============================================
+// Category Tree (collapsible)
+// =============================================
+.category-tree-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-tree-node {
+  margin: 2px 0;
+  padding: 2px 0;
+}
+
+.category-tree-list .category-tree-list {
+  padding-left: 20px;
+  border-left: 1px solid #e0e0e0;
+  margin-left: 8px;
+}
+
+.category-tree-toggle {
+  display: inline-block;
+  width: 16px;
+  font-size: 10px;
+  color: #999;
+  cursor: pointer;
+  text-align: center;
+  transition: color 0.2s;
+  user-select: none;
+  &:hover { color: $orange; }
+  &.open { color: $orange; }
+}
+
+.category-tree-toggle-leaf {
+  cursor: default;
+  &:hover { color: #999; }
+}
+
+.category-tree-label {
+  font-weight: 600;
+  color: #555;
+}
+
+// =============================================
+// External link icon (only in post content)
+// =============================================
+.post-body a[href^="http"]:not([href*="bernie6401.github.io"]):not([href*="localhost"]):not(.post-share-btn)::after {
+  content: " \2197";
+  font-size: 0.75em;
+  vertical-align: super;
+  opacity: 0.6;
+}
+
+// =============================================
+// Share buttons
+// =============================================
+.post-share {
+  margin-top: 20px;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+  text-align: center;
+
+  .post-share-title {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 10px;
+  }
+
+  .post-share-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .post-share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    text-decoration: none;
+    color: #fff;
+    transition: opacity 0.2s;
+    &:hover { opacity: 0.85; color: #fff; }
+
+    &.share-x { background: #000; }
+    &.share-linkedin { background: #0077b5; }
+    &.share-copy {
+      background: #6c757d;
+      cursor: pointer;
+      border: none;
+    }
+  }
+}
+
+// =============================================
+// Custom 404 page
+// =============================================
+.error-404 {
+  text-align: center;
+  padding: 60px 20px;
+
+  .error-code {
+    font-size: 120px;
+    font-weight: 700;
+    color: $orange;
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+
+  .error-message {
+    font-size: 22px;
+    color: #666;
+    margin-bottom: 30px;
+  }
+
+  .error-hint {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 30px;
+    font-family: 'Courier New', monospace;
+    padding: 15px;
+    background: #f5f5f5;
+    border-radius: 6px;
+    display: inline-block;
+  }
+
+  .error-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    a {
+      padding: 10px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: opacity 0.2s;
+      &:hover { opacity: 0.85; }
+    }
+
+    .btn-home {
+      background: $orange;
+      color: #fff;
+    }
+
+    .btn-search {
+      background: #6c757d;
+      color: #fff;
+    }
   }
 }

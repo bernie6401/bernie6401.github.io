@@ -1,15 +1,103 @@
-{% comment %} list_categories(paginator, prev_text, next_text) {% endcomment %}
+{% comment %} list_categories - collapsible tree built from ｜-delimited categories {% endcomment %}
 {% capture list_categories %}
-  <ul class="category-list">
+  <ul class="category-list category-tree" id="category-tree">
     {% assign sort_categories = site.categories | sort %}
     {% for cat_posts in sort_categories %}
-    <li class="category-list-item">
+    <li class="category-list-item" data-category="{{ cat_posts[0] }}">
       {% assign cat = cat_posts[0] %}
       {% assign posts = cat_posts[1] %}
       {% assign cat_url_encode = cat | url_encode | replace: '+', '%20' %}
       <a class="category-list-link" href="{{ '/category/#/' | relative_url | append: cat_url_encode }}">{{ cat }}</a>
       <span class="category-list-count">{{ posts.size }}</span>
-    </i>
+    </li>
     {% endfor %}
   </ul>
+  <script>
+  (function() {
+    var tree = document.getElementById('category-tree');
+    if (!tree) return;
+    var items = Array.from(tree.querySelectorAll('.category-list-item'));
+    var sep = '\uff5c'; // ｜
+
+    // Build tree structure
+    var root = {children: {}, items: []};
+    items.forEach(function(li) {
+      var cat = li.getAttribute('data-category');
+      var parts = cat.split(sep);
+      var node = root;
+      for (var i = 0; i < parts.length; i++) {
+        var key = parts[i];
+        if (!node.children[key]) node.children[key] = {children: {}, items: []};
+        node = node.children[key];
+      }
+      node.items.push(li);
+      node.fullCat = cat;
+    });
+
+    function buildTree(node) {
+      var ul = document.createElement('ul');
+      ul.className = 'category-list category-tree-list';
+      var keys = Object.keys(node.children).sort();
+      keys.forEach(function(key) {
+        var child = node.children[key];
+        var li = document.createElement('li');
+        li.className = 'category-tree-node';
+        var childKeys = Object.keys(child.children);
+        var hasChildren = childKeys.length > 0;
+
+        // Toggle button
+        var toggle = document.createElement('span');
+        toggle.className = 'category-tree-toggle' + (hasChildren ? '' : ' category-tree-toggle-leaf');
+        toggle.textContent = hasChildren ? '\u25B6' : ' ';
+        li.appendChild(toggle);
+
+        // Show leaf items (categories that have posts directly)
+        if (child.items.length > 0) {
+          var item = child.items[0];
+          var link = item.querySelector('.category-list-link');
+          var count = item.querySelector('.category-list-count');
+          var a = document.createElement('a');
+          a.className = 'category-list-link';
+          a.href = link.href;
+          a.textContent = key;
+          li.appendChild(a);
+          var span = document.createElement('span');
+          span.className = 'category-list-count';
+          span.textContent = count.textContent;
+          li.appendChild(span);
+        } else {
+          var label = document.createElement('span');
+          label.className = 'category-tree-label';
+          label.textContent = key;
+          li.appendChild(label);
+        }
+
+        if (hasChildren) {
+          var subTree = buildTree(child);
+          subTree.style.display = 'none';
+          li.appendChild(subTree);
+          toggle.addEventListener('click', function() {
+            var open = subTree.style.display !== 'none';
+            subTree.style.display = open ? 'none' : 'block';
+            toggle.textContent = open ? '\u25B6' : '\u25BC';
+            toggle.classList.toggle('open', !open);
+          });
+          // Click label also toggles
+          var clickTarget = li.querySelector('.category-tree-label');
+          if (clickTarget) {
+            clickTarget.style.cursor = 'pointer';
+            clickTarget.addEventListener('click', function() { toggle.click(); });
+          }
+        }
+
+        ul.appendChild(li);
+      });
+      return ul;
+    }
+
+    var newTree = buildTree(root);
+    newTree.id = 'category-tree';
+    tree.parentNode.replaceChild(newTree, tree);
+  })();
+  </script>
 {% endcapture %}

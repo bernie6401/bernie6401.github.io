@@ -353,6 +353,27 @@
       {% endunless %}
     </div>
 
+    {% unless is_index %}
+    <div class="post-share">
+      <div class="post-share-title">Share this post</div>
+      <div class="post-share-links">
+        <a class="post-share-btn share-x"
+           href="https://twitter.com/intent/tweet?url={{ post.url | absolute_url | url_encode }}&text={{ post.title | url_encode }}"
+           target="_blank" rel="noopener noreferrer">
+          <i class="fa fa-twitter"></i> X
+        </a>
+        <a class="post-share-btn share-linkedin"
+           href="https://www.linkedin.com/sharing/share-offsite/?url={{ post.url | absolute_url | url_encode }}"
+           target="_blank" rel="noopener noreferrer">
+          <i class="fa fa-linkedin"></i> LinkedIn
+        </a>
+        <button class="post-share-btn share-copy" onclick="navigator.clipboard.writeText('{{ post.url | absolute_url }}').then(function(){this.innerHTML='<i class=\'fa fa-check\'></i> Copied!'}.bind(this))">
+          <i class="fa fa-link"></i> Copy Link
+        </button>
+      </div>
+    </div>
+    {% endunless %}
+
     <footer class="post-footer">
       {% if post.tags and post.tags.size != 0 and is_index == nil or is_index == false %}
         <div class="post-tags">
