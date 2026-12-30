@@ -1,6 +1,6 @@
 ---
 title: 'DeepLog: Anomaly Detection and Diagnosis from System Logs through Deep Learning'
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Machine Learning, AI Security]
 
 category: "Knowledge｜Survey Papers｜ML-DL + Security"
 date: 2024-05-14

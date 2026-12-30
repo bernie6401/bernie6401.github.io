@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - Szechuan Sauce (Part 1)
-tags: [CyberDefender, Endpoint Forensics]
+tags: [CyberDefender, Endpoint Forensics, Write Up, Blue Team, DFIR, Windows Forensics, Wireshark, Linux]
 
 category: "Security Practice｜CyberDefender｜Endpoint Forensic｜Szechuan Sauce - Medium"
 date: 2024-01-31

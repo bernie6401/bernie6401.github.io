@@ -3,7 +3,7 @@ layout: post
 title: "Algorithm-Greedy Algorithm"
 date: 2026-01-22
 category: "Course｜NTUST Algorithm"
-tags: [NTUST, Algorithm]
+tags: [NTUST, Algorithm, 課程筆記, Programming, Graph Algorithm, Greedy Algorithm]
 draft: false
 toc: true
 comments: true

@@ -1,6 +1,6 @@
 ---
 title: A&D of Network Security - Lab 4(ARP & DNS SPOOFING)
-tags: [NTU, NTU_PADNS]
+tags: [NTU, NTU_PADNS, information security, Network Security, Linux]
 
 category: "Security Course｜NTU PADNS"
 date: 2024-05-10

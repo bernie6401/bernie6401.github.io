@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Interstellar"
 date: 2026-04-21
 category: "Security Practice｜HackTheBox｜Web"
-tags: [HackTheBox, CTF, Web, SSRF, Docker]
+tags: [HackTheBox, CTF, Web, SSRF, Docker, Write Up, Web Security, Practice]
 draft: false
 toc: true
 comments: true

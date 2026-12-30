@@ -1,6 +1,6 @@
 ---
 title: "Git Large File Error - Solution"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Git, Version Control]
 
 category: "Problem Solutions｜Git"
 date: 2024-11-01

@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x10 Hijack Token)
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Privilege Escalation, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜2. 提升權限"
 date: 2024-01-31

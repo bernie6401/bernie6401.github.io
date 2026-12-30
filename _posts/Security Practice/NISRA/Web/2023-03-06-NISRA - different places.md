@@ -1,6 +1,6 @@
 ---
 title: NISRA - different places
-tags: [CTF, Web, NISRA, Book]
+tags: [CTF, Web, NISRA, Book, Write Up, Web Security, Practice]
 
 category: "Security Practice｜NISRA｜Web"
 date: 2023-03-06

@@ -1,6 +1,6 @@
 ---
 title: Cryptography Lec 6(Key Agreement Protocol) - Notes
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Key Exchange, Academic]
 
 category: "Course｜NTU Crypto"
 date: 2023-04-21

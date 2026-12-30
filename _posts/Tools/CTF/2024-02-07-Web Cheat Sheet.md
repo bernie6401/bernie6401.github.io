@@ -1,6 +1,6 @@
 ---
 title: Web Cheat Sheet
-tags: [Tools, CTF, Web]
+tags: [Tools, CTF, Web, 工具教學, Web Security, Linux]
 
 category: "Tools｜CTF"
 date: 2024-02-07

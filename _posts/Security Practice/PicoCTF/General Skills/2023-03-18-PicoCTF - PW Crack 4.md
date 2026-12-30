@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - PW Crack 4
-tags: [PicoCTF, CTF, General Skill]
+tags: [PicoCTF, CTF, General Skill, Write Up, Linux, Scripting]
 
 category: "Security Practice｜PicoCTF｜General Skills"
 date: 2023-03-18

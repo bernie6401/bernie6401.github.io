@@ -1,6 +1,6 @@
 ---
 title: 'Lab: DOM XSS in document.write sink using source location.search inside a select element'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, XSS, Client-Side Attack]
 
 category: "Security Practice｜Portswigger Web Security Academy｜XSS"
 date: 2023-04-25

@@ -1,6 +1,6 @@
 ---
 title: Simple Crypto - 0x05(2023 Lab - LSB)
-tags: [CTF, Crypto, eductf]
+tags: [CTF, Crypto, eductf, information security, NTU, Cryptanalysis, Write Up, Python]
 
 category: "Security Course｜NTU CS｜Crypto"
 date: 2024-01-31

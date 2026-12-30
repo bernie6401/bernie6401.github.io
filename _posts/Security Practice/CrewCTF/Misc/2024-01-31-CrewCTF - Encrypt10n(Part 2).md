@@ -1,6 +1,6 @@
 ---
 title: CrewCTF - Encrypt10n(Part 2)
-tags: [CTF, CrewCTF, Misc]
+tags: [CTF, CrewCTF, Misc, Write Up, Steganography, Linux]
 
 category: "Security Practice｜CrewCTF｜Misc"
 date: 2024-01-31

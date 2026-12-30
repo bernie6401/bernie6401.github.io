@@ -1,6 +1,6 @@
 ---
 title: Uncovering Intent based Leak of Sensitive Data in Android Framework
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Android Security]
 
 category: "Knowledge｜Survey Papers｜Android + Security"
 date: 2024-05-14

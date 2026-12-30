@@ -1,6 +1,6 @@
 ---
 title: Unit Test Practice
-tags: [NTU_ST, Software Testing, NTU]
+tags: [NTU_ST, Software Testing, NTU, 課程筆記, Quality Assurance, Unit Testing]
 
 category: "Course｜NTU ST"
 date: 2022-10-23

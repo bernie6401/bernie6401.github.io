@@ -1,6 +1,6 @@
 ---
 title: AppCrawler
-tags: [Tools]
+tags: [Tools, 工具教學, Mobile Security, Linux]
 
 category: "Tools｜Others｜Android App Crawler"
 date: 2024-09-03

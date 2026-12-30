@@ -1,6 +1,6 @@
 ---
 title: NTU Software Testing Notes
-tags: [NTU_ST, Software Testing, NTU]
+tags: [NTU_ST, Software Testing, NTU, 課程筆記, Quality Assurance, Academic]
 
 category: "Course｜NTU ST"
 date: 2022-11-14

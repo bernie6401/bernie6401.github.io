@@ -1,6 +1,6 @@
 ---
 title: Cryptography and Network Security – Comparative Critique 1
-tags: [NTUCNS, NTU]
+tags: [NTUCNS, NTU, 課程筆記, Network Security, Paper Review, Academic Writing, Privacy Preserving]
 
 category: "Course｜NTU CNS｜Paper Critique"
 date: 2024-02-07

@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - not crypto
-tags: [PicoCTF, CTF, Reverse]
+tags: [PicoCTF, CTF, Reverse, Write Up, Reverse Engineering, GDB, IDA Pro]
 
 category: "Security Practice｜PicoCTF｜Reverse"
 date: 2024-01-31

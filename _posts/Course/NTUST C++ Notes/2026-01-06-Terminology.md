@@ -3,7 +3,7 @@ layout: post
 title: "Terminology"
 date: 2026-01-06
 category: "Course｜NTUST C++ Notes"
-tags: [NTUST, C++]
+tags: [NTUST, C++, 課程筆記, Programming, OOP]
 draft: false
 toc: true
 comments: true

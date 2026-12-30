@@ -1,6 +1,6 @@
 ---
 title: CSRF - APPRENTICE
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, CSRF, Session Management]
 
 category: "Security Practice｜Portswigger Web Security Academy｜CSRF"
 date: 2023-04-25

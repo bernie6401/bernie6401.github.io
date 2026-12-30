@@ -3,7 +3,7 @@ layout: post
 title: "Data Structure Notes"
 date: 2026-01-14
 category: "Course｜NTUST Algorithm"
-tags: [NTUST, Data Structure]
+tags: [NTUST, Data Structure, 課程筆記, Programming, Graph Algorithm]
 draft: false
 toc: true
 comments: true

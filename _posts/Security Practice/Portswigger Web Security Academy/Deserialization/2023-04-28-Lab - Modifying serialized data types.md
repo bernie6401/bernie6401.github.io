@@ -1,6 +1,6 @@
 ---
 title: 'Lab: Modifying serialized data types'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, Deserialization, Server-Side Attack]
 
 category: "Security Practice｜Portswigger Web Security Academy｜Deserialization"
 date: 2023-04-28

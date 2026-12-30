@@ -1,6 +1,6 @@
 ---
 title: NISRA 2023 Enlightened - Jack的flag
-tags: [NISRA, CTF, Misc]
+tags: [NISRA, CTF, Misc, Write Up, Practice, Challenge]
 
 category: "Security Practice｜NISRA｜Misc"
 date: 2024-01-31

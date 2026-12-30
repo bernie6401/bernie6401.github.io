@@ -1,6 +1,6 @@
 ---
 title: BTLO - Phishing Analysis
-tags: [BTLO, Security Operation]
+tags: [BTLO, Security Operation, Write Up, Blue Team, SOC, Security Operations]
 
 category: "Security Practice｜BTLO｜Security Operation"
 date: 2024-01-31

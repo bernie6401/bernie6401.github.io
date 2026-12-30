@@ -3,7 +3,7 @@ layout: post
 title: "Algorithm-Dynamic Programming"
 date: 2026-01-17
 category: "Course｜NTUST Algorithm"
-tags: [NTUST, Algorithm]
+tags: [NTUST, Algorithm, 課程筆記, Programming, Graph Algorithm, Dynamic Programming]
 draft: false
 toc: true
 comments: true

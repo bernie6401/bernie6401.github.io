@@ -1,6 +1,6 @@
 ---
 title: LeetCode - Two Sum
-tags: [LeetCode, Easy]
+tags: [LeetCode, Easy, Programming, Interview Preparation, Array, Python]
 
 category: "Knowledge｜LeetCode｜Easy"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: "Unexpected fatal error while initializing python runtime"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Python, Debug]
 
 category: "Problem Solutions｜Others"
 date: 2024-01-31

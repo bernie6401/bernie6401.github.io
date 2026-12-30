@@ -1,6 +1,6 @@
 ---
 title: side_project_lightbulb_control
-tags: [Side Project]
+tags: [Side Project, Programming, Learning, Study Notes]
 
 category: "Knowledge｜Side Project"
 date: 2022-11-09

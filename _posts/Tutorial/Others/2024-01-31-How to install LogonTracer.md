@@ -1,6 +1,6 @@
 ---
 title: "How to install LogonTracer"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Python, Docker, Linux]
 
 category: "Tutorial｜Others"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: Drozer Cheat Sheet
-tags: [Android, Drozer]
+tags: [Android, Drozer, 工具教學, Mobile Security, Vulnerability Assessment, Linux]
 
 category: "Tools｜Others｜Android Related｜Drozer"
 date: 2024-06-04

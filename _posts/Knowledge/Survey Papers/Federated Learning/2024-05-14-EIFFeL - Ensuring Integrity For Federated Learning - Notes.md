@@ -1,6 +1,6 @@
 ---
 title: 'EIFFeL: Ensuring Integrity For Federated Learning - Notes'
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Federated Learning, Privacy Preserving]
 
 category: "Knowledge｜Survey Papers｜Federated Learning"
 date: 2024-05-14

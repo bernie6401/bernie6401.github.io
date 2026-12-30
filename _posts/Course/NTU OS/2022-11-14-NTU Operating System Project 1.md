@@ -1,6 +1,6 @@
 ---
 title: NTU Operating System Project 1
-tags: [NTU_OS, NTU]
+tags: [NTU_OS, NTU, 課程筆記, Operating System, Academic]
 
 category: "Course｜NTU OS"
 date: 2022-11-14

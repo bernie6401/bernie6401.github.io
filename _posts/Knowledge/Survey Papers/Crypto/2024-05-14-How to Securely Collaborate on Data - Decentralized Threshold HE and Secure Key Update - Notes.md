@@ -1,6 +1,6 @@
 ---
 title: 'How to Securely Collaborate on Data: Decentralized Threshold HE and Secure Key Update - Notes'
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Cryptography]
 
 category: "Knowledge｜Survey Papers｜Crypto"
 date: 2024-05-14

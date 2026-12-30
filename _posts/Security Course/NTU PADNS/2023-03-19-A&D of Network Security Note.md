@@ -1,6 +1,6 @@
 ---
 title: A&D of Network Security Note
-tags: [NTU, NTU_PADNS]
+tags: [NTU, NTU_PADNS, information security, Network Security, Cybersecurity]
 
 category: "Security Course｜NTU PADNS"
 date: 2023-03-19

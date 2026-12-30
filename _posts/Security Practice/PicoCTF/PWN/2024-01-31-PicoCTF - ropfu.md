@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - ropfu
-tags: [PicoCTF, CTF, PWN]
+tags: [PicoCTF, CTF, PWN, Write Up, Binary Exploitation, ROP, Linux]
 
 category: "Security Practice｜PicoCTF｜PWN"
 date: 2024-01-31

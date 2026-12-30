@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x35(2023 Lab - Stack Pivot)
-tags: [eductf, CTF, PWN]
+tags: [eductf, CTF, PWN, information security, NTU, Binary Exploitation, Write Up, Python, Linux]
 
 category: "Security Course｜NTU CS｜PWN"
 date: 2024-01-31

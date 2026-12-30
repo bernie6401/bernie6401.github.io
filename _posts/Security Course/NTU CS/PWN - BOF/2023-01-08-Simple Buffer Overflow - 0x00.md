@@ -1,6 +1,6 @@
 ---
 title: Simple Buffer Overflow - 0x00
-tags: [CTF, PWN, NTUSTISC]
+tags: [CTF, PWN, NTUSTISC, information security, NTU, Binary Exploitation, Write Up, Buffer Overflow]
 
 category: "Security Course｜NTU CS｜PWN - BOF"
 date: 2023-01-08

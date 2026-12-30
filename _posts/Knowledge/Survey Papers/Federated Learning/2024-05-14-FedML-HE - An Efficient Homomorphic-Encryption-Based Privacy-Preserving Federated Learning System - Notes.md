@@ -1,6 +1,6 @@
 ---
 title: FedML-HE - An Efficient Homomorphic-Encryption-Based Privacy-Preserving Federated Learning System - Notes
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Federated Learning, Privacy Preserving]
 
 category: "Knowledge｜Survey Papers｜Federated Learning"
 date: 2024-05-14

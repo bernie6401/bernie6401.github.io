@@ -3,7 +3,7 @@ layout: post
 title: "How to address filtering unicode in search.xml"
 date: 2025-04-19
 category: "Problem Solutions｜Blog"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Blog, Web Development]
 draft: false
 toc: true
 comments: true

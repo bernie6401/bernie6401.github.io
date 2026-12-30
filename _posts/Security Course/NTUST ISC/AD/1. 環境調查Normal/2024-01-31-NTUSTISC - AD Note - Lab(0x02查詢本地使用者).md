@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x02查詢本地使用者)
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Enumeration, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜1. 環境調查Normal"
 date: 2024-01-31

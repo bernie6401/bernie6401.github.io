@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Mini RSA
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, RSA, Linux]
 
 category: "Security Practice｜PicoCTF｜Crypto｜RSA"
 date: 2023-06-10

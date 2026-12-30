@@ -1,6 +1,6 @@
 ---
 title: 'Lab: SQL injection UNION attack, retrieving data from other tables'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, SQL Injection, Database Security]
 
 category: "Security Practice｜Portswigger Web Security Academy｜SQL"
 date: 2023-04-25

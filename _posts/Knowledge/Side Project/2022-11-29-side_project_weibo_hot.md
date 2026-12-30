@@ -1,6 +1,6 @@
 ---
 title: side_project_weibo_hot
-tags: [Side Project]
+tags: [Side Project, Programming, Learning, Study Notes]
 
 category: "Knowledge｜Side Project"
 date: 2022-11-29

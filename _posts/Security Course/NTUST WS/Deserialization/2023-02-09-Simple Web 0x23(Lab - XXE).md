@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x23(Lab - XXE)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Deserialization]
 
 category: "Security Course｜NTUST WS｜Deserialization"
 date: 2023-02-09

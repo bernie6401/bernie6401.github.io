@@ -1,6 +1,6 @@
 ---
 title: Machine Learning Hand-write Homework & Answer
-tags: [NTU_ML, Machine Learning, NTU, Book]
+tags: [NTU_ML, Machine Learning, NTU, Book, 課程筆記, Deep Learning, Homework]
 
 category: "Course｜NTU ML"
 date: 2023-01-16

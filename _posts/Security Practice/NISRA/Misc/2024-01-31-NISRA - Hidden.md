@@ -1,6 +1,6 @@
 ---
 title: NISRA - Hidden?
-tags: [NISRA, CTF, Misc]
+tags: [NISRA, CTF, Misc, Write Up, Linux, Practice]
 
 category: "Security Practice｜NISRA｜Misc"
 date: 2024-01-31

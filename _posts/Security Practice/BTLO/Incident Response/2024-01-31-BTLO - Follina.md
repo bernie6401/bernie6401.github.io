@@ -1,6 +1,6 @@
 ---
 title: BTLO - Follina
-tags: [Incident Response, BTLO]
+tags: [Incident Response, BTLO, Write Up, Blue Team, DFIR, Linux]
 
 category: "Security Practice｜BTLO｜Incident Response"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x39(Lab - Double Free)
-tags: [eductf, CTF, PWN]
+tags: [eductf, CTF, PWN, information security, NTU, Binary Exploitation, Write Up]
 
 category: "Security Course｜NTU CS｜PWN"
 date: 2024-01-31

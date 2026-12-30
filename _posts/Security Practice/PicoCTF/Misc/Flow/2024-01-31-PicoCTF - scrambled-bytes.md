@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - scrambled-bytes
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Network Forensics, Python, Wireshark]
 
 category: "Security Practice｜PicoCTF｜Misc｜Flow"
 date: 2024-01-31

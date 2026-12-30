@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - New Caesar
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, Classical Cipher, Linux]
 
 category: "Security Practice｜PicoCTF｜Crypto｜Classic"
 date: 2023-03-18

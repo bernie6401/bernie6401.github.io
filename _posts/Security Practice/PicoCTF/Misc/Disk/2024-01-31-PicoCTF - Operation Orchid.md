@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Operation Orchid
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Disk Forensics, Linux]
 
 category: "Security Practice｜PicoCTF｜Misc｜Disk"
 date: 2024-01-31

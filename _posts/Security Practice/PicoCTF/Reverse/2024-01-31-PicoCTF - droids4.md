@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - droids4
-tags: [PicoCTF, Reverse, CTF]
+tags: [PicoCTF, Reverse, CTF, Write Up, Reverse Engineering, Practice]
 
 category: "Security Practice｜PicoCTF｜Reverse"
 date: 2024-01-31

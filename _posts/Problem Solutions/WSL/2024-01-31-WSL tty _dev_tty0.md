@@ -1,6 +1,6 @@
 ---
 title: "WSL tty /dev/tty0"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, WSL, Linux]
 
 category: "Problem Solutions｜WSL"
 date: 2024-01-31

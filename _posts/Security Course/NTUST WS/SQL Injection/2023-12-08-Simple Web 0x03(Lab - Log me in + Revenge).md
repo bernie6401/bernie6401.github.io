@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x03(Lab - Log me in + Revenge)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, SQL Injection]
 
 category: "Security Course｜NTUST WS｜SQL Injection"
 date: 2023-12-08

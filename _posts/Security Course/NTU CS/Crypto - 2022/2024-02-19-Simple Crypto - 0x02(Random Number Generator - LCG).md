@@ -1,6 +1,6 @@
 ---
 title: Simple Crypto - 0x02(Random Number Generator - LCG)
-tags: [CTF, Crypto, eductf]
+tags: [CTF, Crypto, eductf, information security, NTU, Cryptanalysis, Write Up, Python]
 
 category: "Security Course｜NTU CS｜Crypto - 2022"
 date: 2024-02-19

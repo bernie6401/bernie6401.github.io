@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x18(Lab - Magic Cat)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Deserialization, Linux]
 
 category: "Security Course｜NTUST WS｜Deserialization"
 date: 2024-01-01

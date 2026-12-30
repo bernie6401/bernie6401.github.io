@@ -1,6 +1,6 @@
 ---
 title: NTU CS 2023 HW4 Write Up
-tags: [eductf, Web]
+tags: [eductf, Web, information security, NTU, Web Security, CTF, Write Up]
 
 category: "Security Course｜NTU CS｜Web"
 date: 2024-01-31

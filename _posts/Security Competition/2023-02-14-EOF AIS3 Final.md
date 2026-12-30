@@ -1,6 +1,6 @@
 ---
 title: EOF AIS3 Final
-tags: [CTF, AIS3]
+tags: [CTF, AIS3, Write Up, information security, Competition, Python]
 
 category: "Security Competition"
 date: 2023-02-14

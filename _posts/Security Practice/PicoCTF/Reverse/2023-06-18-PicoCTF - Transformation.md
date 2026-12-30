@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Transformation
-tags: [PicoCTF, CTF, Reverse]
+tags: [PicoCTF, CTF, Reverse, Write Up, Reverse Engineering, Practice]
 
 category: "Security Practice｜PicoCTF｜Reverse"
 date: 2023-06-18

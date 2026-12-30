@@ -1,6 +1,6 @@
 ---
 title: Test Sieve - activities exported
-tags: [Android, Drozer]
+tags: [Android, Drozer, 工具教學, Mobile Security, Vulnerability Assessment, Sieve, Linux]
 
 category: "Tools｜Others｜Android Related｜Drozer｜Test Sieve"
 date: 2024-06-04

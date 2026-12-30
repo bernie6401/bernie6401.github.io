@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - WhitePages
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Steganography, Practice]
 
 category: "Security Practice｜PicoCTF｜Misc｜General"
 date: 2023-02-22

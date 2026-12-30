@@ -1,6 +1,6 @@
 ---
 title: Simple Welcome - 0x02 & 0x05(Lab - Nine & Nine-Revenge)
-tags: [CTF, Reverse, eductf]
+tags: [CTF, Reverse, eductf, information security, NTU, Beginner]
 
 category: "Security Course｜NTU CS｜Welcome - 2022"
 date: 2024-03-04

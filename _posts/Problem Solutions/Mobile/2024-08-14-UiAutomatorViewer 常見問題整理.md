@@ -1,6 +1,6 @@
 ---
 title: "UiAutomatorViewer 常見問題整理"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Mobile, Android]
 
 category: "Problem Solutions｜Mobile"
 date: 2024-08-14

@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Eavesdrop
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Network Forensics, Linux]
 
 category: "Security Practice｜PicoCTF｜Misc｜Flow"
 date: 2024-01-31

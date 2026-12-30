@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x22 遠端執行(RDP))
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Lateral Movement, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜4. 遠端執行-讀檔"
 date: 2024-01-31

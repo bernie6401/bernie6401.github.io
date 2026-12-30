@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x18其他方法得到lsass.dmp)
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Credential Dumping, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜3. 更多密碼"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x01(Lab - gitleak)
-tags: [CTF, Web, NTUSTWS]
+tags: [CTF, Web, NTUSTWS, information security, NTUST, Web Security, Write Up, Information Disclosure, Linux]
 
 category: "Security Course｜NTUST WS｜Information Leak"
 date: 2023-01-31

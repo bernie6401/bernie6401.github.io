@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - SRA
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, RSA]
 
 category: "Security Practice｜PicoCTF｜Crypto｜RSA"
 date: 2023-06-18

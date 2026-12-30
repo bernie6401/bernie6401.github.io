@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x06(Lab - Image Space 0x03)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, File Upload]
 
 category: "Security Course｜NTUST WS｜Upload"
 date: 2023-01-31

@@ -1,6 +1,6 @@
 ---
 title: Linux Related
-tags: [名詞解釋]
+tags: [名詞解釋, Reference, 學習資源, Glossary]
 
 category: "Terminology"
 date: 2024-06-13

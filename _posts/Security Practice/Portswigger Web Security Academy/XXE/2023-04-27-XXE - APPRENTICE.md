@@ -1,6 +1,6 @@
 ---
 title: XXE - APPRENTICE
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, XXE, XML]
 
 category: "Security Practice｜Portswigger Web Security Academy｜XXE"
 date: 2023-04-27

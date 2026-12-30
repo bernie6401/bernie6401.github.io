@@ -1,6 +1,6 @@
 ---
 title: Simple Welcome - 0x01(Lab - Let's meet at class)
-tags: [CTF, Crypto, eductf]
+tags: [CTF, Crypto, eductf, information security, NTU, Beginner]
 
 category: "Security Course｜NTU CS｜Welcome - 2022"
 date: 2024-01-31

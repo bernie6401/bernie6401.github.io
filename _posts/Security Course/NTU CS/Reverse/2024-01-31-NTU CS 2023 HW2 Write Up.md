@@ -1,6 +1,6 @@
 ---
 title: NTU CS 2023 HW2 Write Up
-tags: [CTF, Reverse, eductf]
+tags: [CTF, Reverse, eductf, information security, NTU, Reverse Engineering, Write Up, Assembly, IDA Pro]
 
 category: "Security Course｜NTU CS｜Reverse"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: Reverse Cheat Sheet
-tags: [CTF, Reverse, Tools]
+tags: [CTF, Reverse, Tools, 工具教學, Reverse Engineering, Software]
 
 category: "Tools｜CTF"
 date: 2024-01-31

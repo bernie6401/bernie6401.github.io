@@ -1,6 +1,6 @@
 ---
 title: CrewCTF - ez rev
-tags: [CTF, CrewCTF, Reverse]
+tags: [CTF, CrewCTF, Reverse, Write Up, Reverse Engineering, Linux]
 
 category: "Security Practice｜CrewCTF｜Reverse"
 date: 2023-07-16

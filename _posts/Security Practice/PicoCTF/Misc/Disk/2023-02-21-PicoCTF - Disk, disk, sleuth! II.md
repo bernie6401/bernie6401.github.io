@@ -1,6 +1,6 @@
 ---
 title: 'PicoCTF - Disk, disk, sleuth! II'
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Disk Forensics, Practice]
 
 category: "Security Practice｜PicoCTF｜Misc｜Disk"
 date: 2023-02-21

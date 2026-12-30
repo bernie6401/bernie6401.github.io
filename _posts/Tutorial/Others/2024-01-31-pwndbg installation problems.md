@@ -1,6 +1,6 @@
 ---
 title: "pwndbg installation problems"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Python, Linux]
 
 category: "Tutorial｜Others"
 date: 2024-01-31

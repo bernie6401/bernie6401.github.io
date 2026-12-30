@@ -1,6 +1,6 @@
 ---
 title: "WSL2 Cannot List Android Devices"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, WSL, Linux]
 
 category: "Problem Solutions｜WSL"
 date: 2024-08-14

@@ -1,6 +1,6 @@
 ---
 title: CrewCTF - sequence_gallery
-tags: [CTF, CrewCTF, Web]
+tags: [CTF, CrewCTF, Web, Write Up, Web Security, Python, Linux]
 
 category: "Security Practice｜CrewCTF｜Web"
 date: 2024-01-31

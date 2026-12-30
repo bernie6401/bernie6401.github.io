@@ -1,6 +1,6 @@
 ---
 title: 'Lab: SQL injection attack, listing the database contents on Oracle'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, SQL Injection, Database Security]
 
 category: "Security Practice｜Portswigger Web Security Academy｜SQL"
 date: 2023-04-25

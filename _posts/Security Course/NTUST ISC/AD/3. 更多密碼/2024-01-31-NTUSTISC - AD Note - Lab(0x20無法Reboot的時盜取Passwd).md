@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x20無法Reboot的時盜取Passwd)
-tags: [information security, NTUSTISC, AD]
+tags: [information security, NTUSTISC, AD, NTUST, Active Directory, Penetration Testing, Windows Security, Credential Dumping, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜3. 更多密碼"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x19(Lab - PHP Login)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Language Feature]
 
 category: "Security Course｜NTUST WS｜Language Feature"
 date: 2023-02-03

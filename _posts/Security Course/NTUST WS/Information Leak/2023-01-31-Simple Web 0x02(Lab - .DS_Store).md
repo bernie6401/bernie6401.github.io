@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x02(Lab - .DS_Store)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Information Disclosure, Python, Linux]
 
 category: "Security Course｜NTUST WS｜Information Leak"
 date: 2023-01-31

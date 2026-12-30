@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Compress and Attack
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, Python, Linux]
 
 category: "Security Practice｜PicoCTF｜Crypto"
 date: 2023-06-18

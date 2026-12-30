@@ -1,6 +1,6 @@
 ---
 title: Simple Welcome - 0x04(Lab - Script)
-tags: [CTF, Web, eductf]
+tags: [CTF, Web, eductf, information security, NTU, Beginner, Python]
 
 category: "Security Course｜NTU CS｜Welcome - 2022"
 date: 2023-02-15

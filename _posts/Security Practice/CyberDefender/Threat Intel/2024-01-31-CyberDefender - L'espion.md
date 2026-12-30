@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - L'espion
-tags: [CyberDefender, Threat Intel]
+tags: [CyberDefender, Threat Intel, Write Up, Blue Team, DFIR, Threat Intelligence, OSINT, Python, Linux]
 
 category: "Security Practice｜CyberDefender｜Threat Intel"
 date: 2024-01-31

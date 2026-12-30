@@ -1,6 +1,6 @@
 ---
 title: Trapa Interview
-tags: [Interview]
+tags: [Interview, Career, Job Search, Professional]
 category: "Job｜Interview"
 date: 2024-03-27
 ---

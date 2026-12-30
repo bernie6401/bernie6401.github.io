@@ -1,6 +1,6 @@
 ---
 title: Command Cheat Sheet
-tags: [Tools]
+tags: [Tools, 工具教學, Python, Software]
 
 category: "Tools｜Others"
 date: 2024-05-22

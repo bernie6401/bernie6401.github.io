@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - tunn3l v1s10n
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Image Steganography, Linux]
 
 category: "Security Practice｜PicoCTF｜Misc｜Image Stego"
 date: 2023-02-17

@@ -1,6 +1,6 @@
 ---
 title: 'IT Development Related'
-tags: [名詞解釋]
+tags: [名詞解釋, Reference, 學習資源, Software Engineering]
 
 category: "Terminology"
 date: 2024-05-14

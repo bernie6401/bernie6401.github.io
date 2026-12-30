@@ -1,6 +1,6 @@
 ---
 title: Simple Reverse - 0x28(2023 Lab - Super Angry)
-tags: [eductf, CTF, Reverse]
+tags: [eductf, CTF, Reverse, information security, NTU, Reverse Engineering, Write Up, IDA Pro]
 
 category: "Security Course｜NTU CS｜Reverse"
 date: 2024-01-31

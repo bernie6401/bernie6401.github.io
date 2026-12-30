@@ -1,6 +1,6 @@
 ---
 title: Simple Reverse - 0x03(Lab - Why)
-tags: [CTF, eductf, Reverse]
+tags: [CTF, eductf, Reverse, information security, NTU, Reverse Engineering, Write Up, Assembly, IDA Pro]
 
 category: "Security Course｜NTU CS｜Reverse - 2022"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x05偵測查詢的操作)
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Enumeration]
 
 category: "Security Course｜NTUST ISC｜AD｜1. 環境調查Normal"
 date: 2024-01-31

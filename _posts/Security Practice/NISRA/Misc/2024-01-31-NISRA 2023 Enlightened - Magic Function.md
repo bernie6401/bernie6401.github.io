@@ -1,6 +1,6 @@
 ---
 title: NISRA 2023 Enlightened - Magic Function
-tags: [NISRA, CTF, Misc]
+tags: [NISRA, CTF, Misc, Write Up, Python, Linux]
 
 category: "Security Practice｜NISRA｜Misc"
 date: 2024-01-31

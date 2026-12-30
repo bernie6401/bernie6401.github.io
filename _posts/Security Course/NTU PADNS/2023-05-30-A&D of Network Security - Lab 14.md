@@ -1,6 +1,6 @@
 ---
 title: A&D of Network Security - Lab 14
-tags: [NTU, NTU_PADNS]
+tags: [NTU, NTU_PADNS, information security, Network Security, Linux]
 
 category: "Security Course｜NTU PADNS"
 date: 2023-05-30

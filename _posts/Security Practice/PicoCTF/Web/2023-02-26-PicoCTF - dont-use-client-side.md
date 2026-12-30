@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - dont-use-client-side
-tags: [PicoCTF, CTF, Web]
+tags: [PicoCTF, CTF, Web, Write Up, Web Security, Practice]
 
 category: "Security Practice｜PicoCTF｜Web"
 date: 2023-02-26

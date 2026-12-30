@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Easy Peasy Or Bad Questions
-tags: [PicoCTF, CTF]
+tags: [PicoCTF, CTF, Write Up, Linux, Practice]
 
 category: "Security Practice｜PicoCTF｜Bad Questions"
 date: 2024-01-31

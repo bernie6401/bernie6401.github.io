@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - AES-ABC
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, Symmetric Encryption, Python]
 
 category: "Security Practice｜PicoCTF｜Crypto｜DES-AES"
 date: 2023-06-19

@@ -1,6 +1,6 @@
 ---
 title: English Writing Vocabulary
-tags: [English Writing]
+tags: [English Writing, Learning, Study Notes, Reference]
 
 category: "Knowledge"
 date: 2024-06-14

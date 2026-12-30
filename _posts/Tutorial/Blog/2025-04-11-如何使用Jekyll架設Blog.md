@@ -1,7 +1,7 @@
 ---
 title: "如何使用Jekyll架設Blog"
 date: 2025-04-11
-tags: [Tutorial]
+tags: [Tutorial, 教學, Blog, Web Development, Jekyll, GitHub Pages, Linux]
 draft: false
 toc: true
 comments: true

@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - PowerAnalysis Part 1 / Part 2
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, Side Channel Attack]
 
 category: "Security Practice｜PicoCTF｜Crypto｜SideChannel"
 date: 2024-01-31

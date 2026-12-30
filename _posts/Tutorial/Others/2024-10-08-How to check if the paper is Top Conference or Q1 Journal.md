@@ -1,6 +1,6 @@
 ---
 title: "How to check if the paper is Top Conference or Q1 Journal"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Step-by-Step, Guide]
 
 category: "Tutorial｜Others"
 date: 2024-10-08

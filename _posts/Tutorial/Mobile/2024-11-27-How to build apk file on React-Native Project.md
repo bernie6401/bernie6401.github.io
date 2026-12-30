@@ -1,6 +1,6 @@
 ---
 title: "How to build apk file on React-Native Project"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Mobile Security, Linux]
 
 category: "Tutorial｜Mobile"
 date: 2024-11-27

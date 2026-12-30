@@ -1,6 +1,6 @@
 ---
 title: PWN Cheat Sheet
-tags: [PWN, CTF, Tools]
+tags: [PWN, CTF, Tools, 工具教學, Binary Exploitation, Linux]
 
 category: "Tools｜CTF"
 date: 2024-01-31

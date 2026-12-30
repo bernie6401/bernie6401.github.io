@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - VNE
-tags: [PicoCTF, PWN, CTF]
+tags: [PicoCTF, PWN, CTF, Write Up, Binary Exploitation, Practice]
 
 category: "Security Practice｜PicoCTF｜PWN"
 date: 2024-01-31

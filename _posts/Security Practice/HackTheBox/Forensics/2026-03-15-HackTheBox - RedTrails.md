@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - RedTrails"
 date: 2026-03-15
 category: "Security Practice｜HackTheBox｜Forensics"
-tags: [HackTheBox, CTF, Forensics]
+tags: [HackTheBox, CTF, Forensics, Write Up, Digital Forensics, Linux]
 draft: false
 toc: true
 comments: true

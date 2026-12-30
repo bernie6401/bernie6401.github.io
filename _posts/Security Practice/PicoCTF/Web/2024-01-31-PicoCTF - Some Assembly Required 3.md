@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Some Assembly Required 3
-tags: [PicoCTF, CTF, Web]
+tags: [PicoCTF, CTF, Web, Write Up, Web Security, Linux]
 
 category: "Security Practice｜PicoCTF｜Web"
 date: 2024-01-31

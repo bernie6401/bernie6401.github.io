@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x24(Lab - how2http)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Beginner]
 
 category: "Security Course｜NTUST WS｜Beginner"
 date: 2024-01-31

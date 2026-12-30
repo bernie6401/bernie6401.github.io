@@ -3,7 +3,7 @@ layout: post
 title: "Unlisted Lab"
 date: 2026-02-27
 category: "Security Course｜NTU CS｜Web"
-tags: [CTF, Web, eductf]
+tags: [CTF, Web, eductf, information security, NTU, Web Security, Write Up]
 draft: false
 toc: true
 comments: true

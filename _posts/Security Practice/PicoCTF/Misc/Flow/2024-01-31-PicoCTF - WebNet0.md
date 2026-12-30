@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - WebNet0
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Network Forensics, Wireshark]
 
 category: "Security Practice｜PicoCTF｜Misc｜Flow"
 date: 2024-01-31

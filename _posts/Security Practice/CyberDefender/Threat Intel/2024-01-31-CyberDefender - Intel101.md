@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - Intel101
-tags: [CyberDefender, Threat Intel]
+tags: [CyberDefender, Threat Intel, Write Up, Blue Team, DFIR, Threat Intelligence, OSINT]
 
 category: "Security Practice｜CyberDefender｜Threat Intel"
 date: 2024-01-31

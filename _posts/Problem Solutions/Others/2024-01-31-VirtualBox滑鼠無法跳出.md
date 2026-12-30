@@ -1,6 +1,6 @@
 ---
 title: "VirtualBox滑鼠無法跳出"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Debug, Fix]
 
 category: "Problem Solutions｜Others"
 date: 2024-01-31

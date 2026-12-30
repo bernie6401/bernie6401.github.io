@@ -1,6 +1,6 @@
 ---
 title: NTU Machine Learning Final Project Proposal Notes
-tags: [NTU_ML, Machine Learning, NTU]
+tags: [NTU_ML, Machine Learning, NTU, 課程筆記, Deep Learning, CNN]
 
 category: "Course｜NTU ML"
 date: 2022-11-16

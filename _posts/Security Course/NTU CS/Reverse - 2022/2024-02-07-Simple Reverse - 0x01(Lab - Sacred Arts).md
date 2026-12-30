@@ -1,6 +1,6 @@
 ---
 title: Simple Reverse - 0x01(Lab - Sacred Arts)
-tags: [Reverse, CTF, eductf]
+tags: [Reverse, CTF, eductf, information security, NTU, Reverse Engineering, Write Up, IDA Pro]
 
 category: "Security Course｜NTU CS｜Reverse - 2022"
 date: 2024-02-07

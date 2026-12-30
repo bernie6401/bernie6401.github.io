@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x07當前網域控制站(DC))
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Enumeration, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜1. 環境調查Normal"
 date: 2024-01-31

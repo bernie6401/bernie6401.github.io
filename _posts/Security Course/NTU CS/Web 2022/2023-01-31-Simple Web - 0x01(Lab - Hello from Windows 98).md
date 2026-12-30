@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x01(Lab - Hello from Windows 98)
-tags: [CTF, Web, eductf]
+tags: [CTF, Web, eductf, information security, NTU, Web Security, Write Up]
 
 category: "Security Course｜NTU CS｜Web 2022"
 date: 2023-01-31

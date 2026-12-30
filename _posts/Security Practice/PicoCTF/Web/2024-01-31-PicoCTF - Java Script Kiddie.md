@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Java Script Kiddie
-tags: [PicoCTF, CTF, Web]
+tags: [PicoCTF, CTF, Web, Write Up, Web Security, Practice]
 
 category: "Security Practice｜PicoCTF｜Web"
 date: 2024-01-31

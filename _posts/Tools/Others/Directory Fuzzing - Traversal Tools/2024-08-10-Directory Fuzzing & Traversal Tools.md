@@ -1,6 +1,6 @@
 ---
 title: Directory Fuzzing/Traversal Tools
-tags: [Tools]
+tags: [Tools, 工具教學, Web Security, Fuzzing, Penetration Testing]
 
 category: "Tools｜Others｜Directory Fuzzing - Traversal Tools"
 date: 2024-08-10

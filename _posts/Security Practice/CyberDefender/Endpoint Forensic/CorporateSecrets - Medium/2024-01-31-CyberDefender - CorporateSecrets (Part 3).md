@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - CorporateSecrets (Part 3)
-tags: [CyberDefender, Endpoint Forensics]
+tags: [CyberDefender, Endpoint Forensics, Write Up, Blue Team, DFIR, Windows Forensics]
 
 category: "Security Practice｜CyberDefender｜Endpoint Forensic｜CorporateSecrets - Medium"
 date: 2024-01-31

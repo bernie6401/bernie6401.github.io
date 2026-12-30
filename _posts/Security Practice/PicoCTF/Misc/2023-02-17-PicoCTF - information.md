@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - information
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Steganography, Linux]
 
 category: "Security Practice｜PicoCTF｜Misc"
 date: 2023-02-17

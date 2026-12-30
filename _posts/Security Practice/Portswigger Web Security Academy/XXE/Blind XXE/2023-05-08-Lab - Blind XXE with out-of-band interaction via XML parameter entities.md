@@ -1,6 +1,6 @@
 ---
 title: 'Lab: Blind XXE with out-of-band interaction via XML parameter entities'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, XXE, XML, Blind Attack]
 
 category: "Security Practice｜Portswigger Web Security Academy｜XXE｜Blind XXE"
 date: 2023-05-08

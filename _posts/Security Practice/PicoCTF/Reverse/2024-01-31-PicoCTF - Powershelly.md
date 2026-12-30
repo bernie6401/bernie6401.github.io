@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Powershelly
-tags: [PicoCTF, CTF, Reverse]
+tags: [PicoCTF, CTF, Reverse, Write Up, Reverse Engineering, Python, Linux]
 
 category: "Security Practice｜PicoCTF｜Reverse"
 date: 2024-01-31

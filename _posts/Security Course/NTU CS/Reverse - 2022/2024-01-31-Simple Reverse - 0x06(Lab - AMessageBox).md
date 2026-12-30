@@ -1,6 +1,6 @@
 ---
 title: Simple Reverse 0x06(Lab - AMessageBox)
-tags: [CTF, Reverse, eductf]
+tags: [CTF, Reverse, eductf, information security, NTU, Reverse Engineering, Write Up, IDA Pro]
 
 category: "Security Course｜NTU CS｜Reverse - 2022"
 date: 2024-01-31

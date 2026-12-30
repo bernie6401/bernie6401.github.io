@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x11(format string bug)
-tags: [CTF, PWN, eductf]
+tags: [CTF, PWN, eductf, information security, NTU, Binary Exploitation, Write Up, Format String, Linux]
 
 category: "Security Course｜NTU CS｜PWN - 2022"
 date: 2023-01-29

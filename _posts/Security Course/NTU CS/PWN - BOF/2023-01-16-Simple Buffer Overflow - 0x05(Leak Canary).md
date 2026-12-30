@@ -1,6 +1,6 @@
 ---
 title: Simple Buffer Overflow - 0x05(Leak Canary)
-tags: [CTF, PWN, eductf]
+tags: [CTF, PWN, eductf, information security, NTU, Binary Exploitation, Write Up, Buffer Overflow, Python, Linux]
 
 category: "Security Course｜NTU CS｜PWN - BOF"
 date: 2023-01-16

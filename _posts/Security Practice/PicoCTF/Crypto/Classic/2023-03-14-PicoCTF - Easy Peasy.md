@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Easy Peasy
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, Classical Cipher, Python]
 
 category: "Security Practice｜PicoCTF｜Crypto｜Classic"
 date: 2023-03-14

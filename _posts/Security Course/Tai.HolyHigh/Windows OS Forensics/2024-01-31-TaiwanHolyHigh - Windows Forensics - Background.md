@@ -1,6 +1,6 @@
 ---
 title: TaiwanHolyHigh - Windows Forensics - Background
-tags: [TaiwanHolyHigh, Forensics, Windows]
+tags: [TaiwanHolyHigh, Forensics, Windows, information security, Digital Forensics, Blue Team, Windows Forensics]
 
 category: "Security Course｜Tai.HolyHigh｜Windows OS Forensics"
 date: 2024-01-31

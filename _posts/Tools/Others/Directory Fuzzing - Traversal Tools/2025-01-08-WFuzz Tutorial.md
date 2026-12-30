@@ -1,6 +1,6 @@
 ---
 title: WFuzz Tutorial
-tags: [Tools]
+tags: [Tools, 工具教學, Web Security, Fuzzing, Penetration Testing, Python, Linux]
 
 category: "Tools｜Others｜Directory Fuzzing - Traversal Tools"
 date: 2025-01-08

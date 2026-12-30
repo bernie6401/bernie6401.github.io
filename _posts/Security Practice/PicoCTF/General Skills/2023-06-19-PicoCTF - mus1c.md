@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - mus1c
-tags: [PicoCTF, CTF, General Skill]
+tags: [PicoCTF, CTF, General Skill, Write Up, Linux, Scripting]
 
 category: "Security Practice｜PicoCTF｜General Skills"
 date: 2023-06-19

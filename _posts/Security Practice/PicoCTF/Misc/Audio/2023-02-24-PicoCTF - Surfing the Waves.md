@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Surfing the Waves
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Audio Steganography, Practice]
 
 category: "Security Practice｜PicoCTF｜Misc｜Audio"
 date: 2023-02-24

@@ -1,6 +1,6 @@
 ---
 title: A MITM Based Penetration Test Efficiency Improvement Approach for Traffic-Encrypted Mobile Apps of Power Industry
-tags: [NTU, Meeting Paper]
+tags: [NTU, Meeting Paper, Paper Review, Research, Android Security]
 
 category: "Knowledge｜Survey Papers｜Android + Security"
 date: 2024-05-16

@@ -1,6 +1,6 @@
 ---
 title: 'Fastbot2: Reusable Automated Model-based GUI Testing for Android Enhanced by Reinforcement Learning'
-tags: [Meeting Paper]
+tags: [Meeting Paper, Paper Review, Research, Android Security, GUI Testing, Automated Testing]
 
 category: "Knowledge｜Survey Papers｜Android + Security｜GUI Testing"
 date: 2025-03-21

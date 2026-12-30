@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Dusty Alleys"
 date: 2026-03-21
 category: "Security Practice｜HackTheBox｜Web"
-tags: [HackTheBox, CTF, Web]
+tags: [HackTheBox, CTF, Web, Write Up, Web Security, Practice]
 draft: false
 toc: true
 comments: true

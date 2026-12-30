@@ -1,6 +1,6 @@
 ---
 title: Latex Cheat Sheet
-tags: [LaTeX]
+tags: [LaTeX, 工具教學, Software, Reference]
 
 category: "Tools｜Others"
 date: 2023-11-23

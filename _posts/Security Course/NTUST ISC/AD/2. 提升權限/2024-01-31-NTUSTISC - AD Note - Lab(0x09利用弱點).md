@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x09利用弱點)
-tags: [information security, NTUSTISC, AD]
+tags: [information security, NTUSTISC, AD, NTUST, Active Directory, Penetration Testing, Windows Security, Privilege Escalation, Python, Linux]
 
 category: "Security Course｜NTUST ISC｜AD｜2. 提升權限"
 date: 2024-01-31

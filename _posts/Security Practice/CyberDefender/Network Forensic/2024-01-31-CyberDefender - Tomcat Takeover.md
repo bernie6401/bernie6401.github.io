@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - Tomcat Takeover
-tags: [CyberDefender, Network Forensics]
+tags: [CyberDefender, Network Forensics, Write Up, Blue Team, DFIR, Packet Analysis]
 
 category: "Security Practice｜CyberDefender｜Network Forensic"
 date: 2024-01-31

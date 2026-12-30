@@ -1,6 +1,6 @@
 ---
 title: Simple Crypto - 0x07(2023 HW - Oracle)
-tags: [eductf, CTF, Crypto]
+tags: [eductf, CTF, Crypto, information security, NTU, Cryptanalysis, Write Up]
 
 category: "Security Course｜NTU CS｜Crypto"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Matryoshka doll
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Steganography, Linux]
 
 category: "Security Practice｜PicoCTF｜Misc｜General"
 date: 2023-02-17

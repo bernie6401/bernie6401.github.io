@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x10(seccomp/Lab - rop2win)
-tags: [CTF, PWN, eductf]
+tags: [CTF, PWN, eductf, information security, NTU, Binary Exploitation, Write Up, ROP, Linux]
 
 category: "Security Course｜NTU CS｜PWN - 2022"
 date: 2023-01-29

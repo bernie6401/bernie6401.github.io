@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x11(Lab - XSS Me)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Frontend Security]
 
 category: "Security Course｜NTUST WS｜Fronted"
 date: 2023-02-09

@@ -1,6 +1,6 @@
 ---
 title: NTU CS HW0 Write Up
-tags: [CTF, Welcome, eductf]
+tags: [CTF, Welcome, eductf, information security, NTU, Beginner, Linux]
 
 category: "Security Course｜NTU CS｜Welcome"
 date: 2024-01-31

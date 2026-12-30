@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - WPA-ing Out
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Network Forensics, Wireshark, Linux]
 
 category: "Security Practice｜PicoCTF｜Misc｜Flow"
 date: 2023-02-22

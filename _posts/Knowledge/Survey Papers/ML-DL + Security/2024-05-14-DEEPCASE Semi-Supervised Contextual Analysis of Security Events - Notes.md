@@ -1,6 +1,6 @@
 ---
 title: DEEPCASE Semi-Supervised Contextual Analysis of Security Events - Notes
-tags: [NTU, Meeting Paper]
+tags: [NTU, Meeting Paper, Paper Review, Research, Machine Learning, AI Security]
 
 category: "Knowledge｜Survey Papers｜ML-DL + Security"
 date: 2024-05-14

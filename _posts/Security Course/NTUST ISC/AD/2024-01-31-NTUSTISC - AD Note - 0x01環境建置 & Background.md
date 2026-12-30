@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - 環境建置 & Background
-tags: [AD, information security, NTUSTISC]
+tags: [AD, information security, NTUSTISC, NTUST, Active Directory, Penetration Testing, Windows Security]
 
 category: "Security Course｜NTUST ISC｜AD"
 date: 2024-01-31

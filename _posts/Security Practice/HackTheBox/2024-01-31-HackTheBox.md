@@ -1,6 +1,6 @@
 ---
 title: HackTheBox
-tags: [CTF, hackthebox]
+tags: [CTF, hackthebox, Write Up, Linux, Practice]
 
 category: "Security Practice｜HackTheBox"
 date: 2024-01-31

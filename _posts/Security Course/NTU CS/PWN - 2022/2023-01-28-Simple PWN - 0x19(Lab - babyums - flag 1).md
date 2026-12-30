@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x19(Lab - babyums - flag 1)
-tags: [CTF, PWN, eductf]
+tags: [CTF, PWN, eductf, information security, NTU, Binary Exploitation, Write Up]
 
 category: "Security Course｜NTU CS｜PWN - 2022"
 date: 2023-01-28

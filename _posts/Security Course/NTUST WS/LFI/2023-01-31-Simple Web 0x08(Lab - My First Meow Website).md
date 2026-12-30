@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x08(Lab - My First Meow Website)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, File Inclusion]
 
 category: "Security Course｜NTUST WS｜LFI"
 date: 2023-01-31

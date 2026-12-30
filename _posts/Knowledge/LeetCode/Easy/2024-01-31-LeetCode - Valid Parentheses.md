@@ -1,6 +1,6 @@
 ---
 title: LeetCode - Valid Parentheses
-tags: [LeetCode, Easy]
+tags: [LeetCode, Easy, Programming, Interview Preparation, Stack/Queue]
 
 category: "Knowledge｜LeetCode｜Easy"
 date: 2024-01-31

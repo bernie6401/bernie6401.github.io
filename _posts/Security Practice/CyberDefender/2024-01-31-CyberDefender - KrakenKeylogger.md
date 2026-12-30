@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - KrakenKeylogger
-tags: [CyberDefender, Endpoint Forensics]
+tags: [CyberDefender, Endpoint Forensics, Write Up, Blue Team, DFIR]
 
 category: "Security Practice｜CyberDefender"
 date: 2024-01-31

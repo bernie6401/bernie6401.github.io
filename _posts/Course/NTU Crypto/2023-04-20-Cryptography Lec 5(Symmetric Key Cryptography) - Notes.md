@@ -1,6 +1,6 @@
 ---
 title: Cryptography Lec 5(Symmetric Key Cryptography) - Notes
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Symmetric Encryption, Academic]
 
 category: "Course｜NTU Crypto"
 date: 2023-04-20

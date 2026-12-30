@@ -1,6 +1,6 @@
 ---
 title: NTU CS 2023 HW3 Write Up
-tags: [eductf, CTF, PWN]
+tags: [eductf, CTF, PWN, information security, NTU, Binary Exploitation, Write Up, Shellcode, Python]
 
 category: "Security Course｜NTU CS｜PWN"
 date: 2024-01-31

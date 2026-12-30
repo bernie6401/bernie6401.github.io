@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x41(2023 HW - Double Injection - FLAG1)
-tags: [eductf, CTF, Web]
+tags: [eductf, CTF, Web, information security, NTU, Web Security, Write Up, Docker, Linux]
 
 category: "Security Course｜NTU CS｜Web"
 date: 2024-02-03

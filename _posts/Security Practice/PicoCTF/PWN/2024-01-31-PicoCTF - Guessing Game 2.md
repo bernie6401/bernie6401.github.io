@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Guessing Game 2
-tags: [PicoCTF, CTF, PWN]
+tags: [PicoCTF, CTF, PWN, Write Up, Binary Exploitation, Buffer Overflow, ROP]
 
 category: "Security Practice｜PicoCTF｜PWN"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: NTU Machine Learning Homework 1
-tags: [NTU_ML, Machine Learning, NTU]
+tags: [NTU_ML, Machine Learning, NTU, 課程筆記, Deep Learning, Homework]
 
 category: "Course｜NTU ML"
 date: 2023-01-16

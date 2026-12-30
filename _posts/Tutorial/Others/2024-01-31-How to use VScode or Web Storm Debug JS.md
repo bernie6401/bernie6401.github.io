@@ -1,6 +1,6 @@
 ---
 title: "How to use VScode / Web Storm Debug JS"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Linux, Step-by-Step]
 
 category: "Tutorial｜Others"
 date: 2024-01-31

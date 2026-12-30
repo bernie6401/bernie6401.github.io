@@ -1,6 +1,6 @@
 ---
 title: NTU Compiler Technology Project 2
-tags: [NTU_CT, NTU]
+tags: [NTU_CT, NTU, 課程筆記, Compiler, Programming Project]
 
 category: "Course｜NTU CT"
 date: 2022-11-14

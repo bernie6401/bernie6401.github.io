@@ -1,6 +1,6 @@
 ---
 title: Forensics Cheat Sheet
-tags: [Forensics, Tools, CTF]
+tags: [Forensics, Tools, CTF, 工具教學, Digital Forensics, Cheat Sheet, Python, Linux]
 
 category: "Tools｜CTF"
 date: 2024-01-31

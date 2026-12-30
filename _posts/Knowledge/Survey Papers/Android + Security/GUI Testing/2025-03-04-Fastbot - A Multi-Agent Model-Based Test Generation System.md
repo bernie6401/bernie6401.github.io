@@ -1,6 +1,6 @@
 ---
 title: 'Fastbot: A Multi-Agent Model-Based Test Generation System'
-tags: [Meeting Paper]
+tags: [Meeting Paper, Paper Review, Research, Android Security, GUI Testing, Automated Testing]
 
 category: "Knowledge｜Survey Papers｜Android + Security｜GUI Testing"
 date: 2025-03-04

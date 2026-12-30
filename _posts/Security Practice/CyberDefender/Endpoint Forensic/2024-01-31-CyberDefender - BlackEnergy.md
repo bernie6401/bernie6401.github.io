@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - BlackEnergy
-tags: [CyberDefender, Endpoint Forensics]
+tags: [CyberDefender, Endpoint Forensics, Write Up, Blue Team, DFIR, Windows Forensics, Linux]
 
 category: "Security Practice｜CyberDefender｜Endpoint Forensic"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - Hunter (Part 1)
-tags: [CyberDefender, Endpoint Forensics]
+tags: [CyberDefender, Endpoint Forensics, Write Up, Blue Team, DFIR, Windows Forensics]
 
 category: "Security Practice｜CyberDefender｜Endpoint Forensic｜Hunter - Medium"
 date: 2024-01-31

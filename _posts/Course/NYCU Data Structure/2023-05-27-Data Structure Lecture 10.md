@@ -1,6 +1,6 @@
 ---
 title: Lecture 10
-tags: [Data Structure, NYCU]
+tags: [Data Structure, NYCU, 課程筆記, Programming, Academic]
 
 category: "Course｜NYCU Data Structure"
 date: 2023-05-27

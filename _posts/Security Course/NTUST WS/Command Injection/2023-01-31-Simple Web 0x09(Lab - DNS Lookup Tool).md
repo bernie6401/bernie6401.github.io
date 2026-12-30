@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x09(Lab - DNS Lookup Tool)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Command Injection]
 
 category: "Security Course｜NTUST WS｜Command Injection"
 date: 2023-01-31

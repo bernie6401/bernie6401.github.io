@@ -1,6 +1,6 @@
 ---
 title: WordPress API 分類
-tags: [problem solution]
+tags: [problem solution, Reference, 學習資源, Glossary]
 
 category: "Terminology"
 date: 2025-01-19

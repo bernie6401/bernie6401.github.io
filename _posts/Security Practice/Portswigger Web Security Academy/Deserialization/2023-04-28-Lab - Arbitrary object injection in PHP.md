@@ -1,6 +1,6 @@
 ---
 title: 'Lab: Arbitrary object injection in PHP'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, Deserialization, Server-Side Attack, Python]
 
 category: "Security Practice｜Portswigger Web Security Academy｜Deserialization"
 date: 2023-04-28

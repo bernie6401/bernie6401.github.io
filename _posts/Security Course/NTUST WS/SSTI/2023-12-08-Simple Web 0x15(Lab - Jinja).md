@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x15(Lab - Jinja)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, SSTI]
 
 category: "Security Course｜NTUST WS｜SSTI"
 date: 2023-12-08

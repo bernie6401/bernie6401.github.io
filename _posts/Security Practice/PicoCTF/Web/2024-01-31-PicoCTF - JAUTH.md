@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - JAUTH
-tags: [Web, PicoCTF, CTF]
+tags: [Web, PicoCTF, CTF, Write Up, Web Security, Practice]
 
 category: "Security Practice｜PicoCTF｜Web"
 date: 2024-01-31

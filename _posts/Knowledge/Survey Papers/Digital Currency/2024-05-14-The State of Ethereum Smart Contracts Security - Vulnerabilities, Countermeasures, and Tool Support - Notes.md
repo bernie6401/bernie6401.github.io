@@ -1,6 +1,6 @@
 ---
 title: 'The State of Ethereum Smart Contracts Security: Vulnerabilities, Countermeasures, and Tool Support - Notes'
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Blockchain, Cryptocurrency]
 
 category: "Knowledge｜Survey Papers｜Digital Currency"
 date: 2024-05-14

@@ -1,6 +1,6 @@
 ---
 title: "MITMProxy相關問題整理"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Academic Writing, Endnote]
 
 category: "Problem Solutions｜碩論和Endnote"
 date: 2024-09-05

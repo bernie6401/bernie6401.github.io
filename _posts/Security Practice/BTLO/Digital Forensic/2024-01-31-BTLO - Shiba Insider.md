@@ -1,6 +1,6 @@
 ---
 title: BTLO - Shiba Insider
-tags: [BTLO, Digital Forensics]
+tags: [BTLO, Digital Forensics, Write Up, Blue Team, DFIR, Wireshark, Linux]
 
 category: "Security Practice｜BTLO｜Digital Forensic"
 date: 2024-01-31

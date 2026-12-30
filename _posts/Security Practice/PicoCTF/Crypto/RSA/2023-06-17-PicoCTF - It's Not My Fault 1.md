@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - It's Not My Fault 1
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, RSA, Python]
 
 category: "Security Practice｜PicoCTF｜Crypto｜RSA"
 date: 2023-06-17

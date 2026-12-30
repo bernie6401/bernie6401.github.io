@@ -1,6 +1,6 @@
 ---
 title: TaiwanHolyHigh - SoC基礎維運 - HW2
-tags: [TaiwanHolyHigh]
+tags: [TaiwanHolyHigh, information security, SOC, Blue Team, Security Operations]
 
 category: "Security Course｜Tai.HolyHigh｜SoC基礎維運"
 date: 2024-01-31

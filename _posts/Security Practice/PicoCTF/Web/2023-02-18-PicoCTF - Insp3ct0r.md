@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Insp3ct0r
-tags: [PicoCTF, CTF, Web]
+tags: [PicoCTF, CTF, Web, Write Up, Web Security, Linux]
 
 category: "Security Practice｜PicoCTF｜Web"
 date: 2023-02-18

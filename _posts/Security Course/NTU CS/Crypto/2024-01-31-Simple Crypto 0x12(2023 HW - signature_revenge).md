@@ -1,6 +1,6 @@
 ---
 title: Simple Crypto 0x12(2023 HW - signature_revenge)
-tags: [eductf, CTF, Crypto]
+tags: [eductf, CTF, Crypto, information security, NTU, Cryptanalysis, Write Up]
 
 category: "Security Course｜NTU CS｜Crypto"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - hijacking
-tags: [PicoCTF, CTF, PWN]
+tags: [PicoCTF, CTF, PWN, Write Up, Binary Exploitation, Python, Linux]
 
 category: "Security Practice｜PicoCTF｜PWN"
 date: 2024-01-31

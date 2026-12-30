@@ -3,7 +3,7 @@ layout: post
 title: "Windows Related"
 date: 2026-03-11
 category: "Terminology"
-tags: [名詞解釋]
+tags: [名詞解釋, Reference, 學習資源, Glossary]
 draft: false
 toc: true
 comments: true

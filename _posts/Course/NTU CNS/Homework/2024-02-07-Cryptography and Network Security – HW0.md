@@ -1,6 +1,6 @@
 ---
 title: Cryptography and Network Security – HW0
-tags: [NTUCNS, NTU]
+tags: [NTUCNS, NTU, 課程筆記, Network Security, Homework]
 
 category: "Course｜NTU CNS｜Homework"
 date: 2024-02-07

@@ -3,7 +3,7 @@ layout: post
 title: "C-Like  Related"
 date: 2026-02-25
 category: "Terminology"
-tags: [名詞解釋]
+tags: [名詞解釋, Reference, 學習資源, Glossary]
 draft: false
 toc: true
 comments: true

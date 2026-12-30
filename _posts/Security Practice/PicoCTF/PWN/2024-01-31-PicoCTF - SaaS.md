@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - SaaS
-tags: [PicoCTF, CTF, PWN]
+tags: [PicoCTF, CTF, PWN, Write Up, Binary Exploitation, ROP]
 
 category: "Security Practice｜PicoCTF｜PWN"
 date: 2024-01-31

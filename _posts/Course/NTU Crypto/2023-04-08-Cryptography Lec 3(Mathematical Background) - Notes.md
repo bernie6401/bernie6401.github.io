@@ -1,6 +1,6 @@
 ---
 title: Cryptography Lec 3(Mathematical Background) - Notes
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Mathematics, Key Exchange]
 
 category: "Course｜NTU Crypto"
 date: 2023-04-08

@@ -1,6 +1,6 @@
 ---
 title: 'Lab: CSRF where token is tied to non-session cookie'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, CSRF, Session Management]
 
 category: "Security Practice｜Portswigger Web Security Academy｜CSRF｜Not Complete"
 date: 2023-04-28

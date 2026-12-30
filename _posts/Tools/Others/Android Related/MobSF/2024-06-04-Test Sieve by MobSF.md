@@ -1,6 +1,6 @@
 ---
 title: Test Sieve by MobSF
-tags: [Android, MobSF]
+tags: [Android, MobSF, 工具教學, Mobile Security, Static Analysis, Dynamic Analysis]
 
 category: "Tools｜Others｜Android Related｜MobSF"
 date: 2024-06-04

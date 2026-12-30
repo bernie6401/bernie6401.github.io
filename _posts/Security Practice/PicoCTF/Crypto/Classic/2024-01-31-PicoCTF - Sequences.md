@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - Sequences
-tags: [PicoCTF, CTF, Crypto]
+tags: [PicoCTF, CTF, Crypto, Write Up, Cryptanalysis, Classical Cipher]
 
 category: "Security Practice｜PicoCTF｜Crypto｜Classic"
 date: 2024-01-31

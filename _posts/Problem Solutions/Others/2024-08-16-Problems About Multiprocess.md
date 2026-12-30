@@ -1,6 +1,6 @@
 ---
 title: "Problems About Multiprocess"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Debug, Fix]
 
 category: "Problem Solutions｜Others"
 date: 2024-08-16

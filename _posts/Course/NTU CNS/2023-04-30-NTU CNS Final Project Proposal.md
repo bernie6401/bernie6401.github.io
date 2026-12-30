@@ -1,6 +1,6 @@
 ---
 title: NTU CNS Final Project Proposal
-tags: [NTUCNS, NTU]
+tags: [NTUCNS, NTU, 課程筆記, Network Security, Final Project, Federated Learning, Privacy Preserving]
 
 category: "Course｜NTU CNS"
 date: 2023-04-30

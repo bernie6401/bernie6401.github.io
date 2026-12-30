@@ -1,6 +1,6 @@
 ---
 title: 'CrewCTF - Bad Questions'
-tags: [CrewCTF, CTF]
+tags: [CrewCTF, CTF, Write Up, Beginner, Practice]
 
 category: "Security Practice｜CrewCTF｜Bad"
 date: 2023-07-11

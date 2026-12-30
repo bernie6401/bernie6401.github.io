@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - 會後提及有用的工具
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security]
 
 category: "Security Course｜NTUST ISC｜AD"
 date: 2024-01-31

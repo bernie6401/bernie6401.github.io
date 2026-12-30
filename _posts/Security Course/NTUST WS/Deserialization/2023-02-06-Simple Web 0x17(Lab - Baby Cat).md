@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x17(Lab - Baby Cat)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, Deserialization, Linux]
 
 category: "Security Course｜NTUST WS｜Deserialization"
 date: 2023-02-06

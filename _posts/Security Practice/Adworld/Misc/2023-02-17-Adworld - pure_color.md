@@ -1,6 +1,6 @@
 ---
 title: Adworld - pure_color
-tags: [CTF, Misc, Adworld]
+tags: [CTF, Misc, Adworld, Write Up, Steganography, Practice]
 
 category: "Security Practice｜Adworld｜Misc"
 date: 2023-02-17

@@ -1,6 +1,6 @@
 ---
 title: NTUSTISC - AD Note - Lab(0x21 AS-REP Roasting)
-tags: [NTUSTISC, AD, information security]
+tags: [NTUSTISC, AD, information security, NTUST, Active Directory, Penetration Testing, Windows Security, Credential Dumping]
 
 category: "Security Course｜NTUST ISC｜AD｜3. 更多密碼"
 date: 2024-01-31

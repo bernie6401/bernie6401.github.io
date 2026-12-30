@@ -1,6 +1,6 @@
 ---
 title: Programming Related
-tags: [名詞解釋]
+tags: [名詞解釋, Reference, 學習資源, Python]
 
 category: "Terminology"
 date: 2025-03-21

@@ -1,6 +1,6 @@
 ---
 title: Identifying vulnerabilities of SSL/TLS certificate verification in Android apps with static and dynamic analysis
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Android Security]
 
 category: "Knowledge｜Survey Papers｜Android + Security"
 date: 2024-06-20

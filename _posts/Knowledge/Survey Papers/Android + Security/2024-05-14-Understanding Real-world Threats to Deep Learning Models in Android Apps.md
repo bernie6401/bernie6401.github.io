@@ -1,6 +1,6 @@
 ---
 title: Understanding Real-world Threats to Deep Learning Models in Android Apps
-tags: [Meeting Paper, NTU]
+tags: [Meeting Paper, NTU, Paper Review, Research, Android Security]
 
 category: "Knowledge｜Survey Papers｜Android + Security"
 date: 2024-05-14

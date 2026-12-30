@@ -1,6 +1,6 @@
 ---
 title: "How to use Mailgun/Resend as SMTP server"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Step-by-Step, Guide]
 
 category: "Tutorial｜Others"
 date: 2024-11-26

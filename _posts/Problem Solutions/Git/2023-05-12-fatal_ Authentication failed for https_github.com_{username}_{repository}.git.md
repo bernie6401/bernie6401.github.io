@@ -1,6 +1,6 @@
 ---
 title: 'fatal: Authentication failed for https://github.com/{username}/{repository}.git/'
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Git, Version Control]
 
 category: "Problem Solutions｜Git"
 date: 2023-05-12

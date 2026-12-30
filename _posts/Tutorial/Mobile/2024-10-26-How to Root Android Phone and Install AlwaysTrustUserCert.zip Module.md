@@ -1,6 +1,6 @@
 ---
 title: "How to Root Android Phone and Install AlwaysTrustUserCert.zip Module"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Mobile Security, Android, Android Rooting, Linux]
 
 category: "Tutorial｜Mobile"
 date: 2024-10-26

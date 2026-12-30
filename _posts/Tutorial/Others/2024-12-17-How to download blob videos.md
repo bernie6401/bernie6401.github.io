@@ -1,6 +1,6 @@
 ---
 title: "How to download blob videos"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Linux, Step-by-Step]
 
 category: "Tutorial｜Others"
 date: 2024-12-17

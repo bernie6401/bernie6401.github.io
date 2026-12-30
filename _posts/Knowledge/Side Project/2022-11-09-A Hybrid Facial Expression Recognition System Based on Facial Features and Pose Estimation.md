@@ -1,6 +1,6 @@
 ---
 title: A Hybrid Facial Expression Recognition System Based on Facial Features and Pose Estimation
-tags: [NTUST, Special Topic]
+tags: [NTUST, Special Topic, Side Project, Programming, Learning]
 
 category: "Knowledge｜Side Project"
 date: 2022-11-09

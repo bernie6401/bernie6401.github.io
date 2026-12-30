@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x07(ROP)
-tags: [CTF, PWN, eductf]
+tags: [CTF, PWN, eductf, information security, NTU, Binary Exploitation, Write Up, ROP, Shellcode, Linux]
 
 category: "Security Course｜NTU CS｜PWN - 2022"
 date: 2023-01-16

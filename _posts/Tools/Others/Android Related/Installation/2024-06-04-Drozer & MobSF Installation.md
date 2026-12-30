@@ -1,6 +1,6 @@
 ---
 title: Drozer/MobSF Installation
-tags: [Android, Drozer, MobSF]
+tags: [Android, Drozer, MobSF, 工具教學, Mobile Security, Environment Setup, Docker, Linux]
 
 category: "Tools｜Others｜Android Related｜Installation"
 date: 2024-06-04

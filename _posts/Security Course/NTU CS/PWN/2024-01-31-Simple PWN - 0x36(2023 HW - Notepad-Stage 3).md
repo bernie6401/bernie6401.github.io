@@ -1,6 +1,6 @@
 ---
 title: Simple PWN - 0x36(2023 HW - Notepad-Stage 3)
-tags: [eductf, CTF, PWN]
+tags: [eductf, CTF, PWN, information security, NTU, Binary Exploitation, Write Up, Shellcode]
 
 category: "Security Course｜NTU CS｜PWN"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: Adworld - miao~
-tags: [Adworld, CTF, Misc]
+tags: [Adworld, CTF, Misc, Write Up, Steganography, Linux]
 
 category: "Security Practice｜Adworld｜Misc"
 date: 2024-01-31

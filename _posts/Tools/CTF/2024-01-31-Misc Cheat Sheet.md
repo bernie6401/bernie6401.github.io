@@ -1,6 +1,6 @@
 ---
 title: Misc Cheat Sheet
-tags: [Tools, CTF, Misc]
+tags: [Tools, CTF, Misc, 工具教學, Steganography, Linux]
 
 category: "Tools｜CTF"
 date: 2024-01-31

@@ -1,6 +1,6 @@
 ---
 title: 'Lab: CSRF where token validation depends on request method'
-tags: [Portswigger Web Security Academy, Web]
+tags: [Portswigger Web Security Academy, Web, Write Up, Web Security, OWASP, CSRF, Session Management]
 
 category: "Security Practice｜Portswigger Web Security Academy｜CSRF｜針對CSRF Token與同源政策的繞過手段"
 date: 2023-04-25

@@ -1,6 +1,6 @@
 ---
 title: Cryptography Lec 2(Historical Ciphers) - Notes
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Classical Cipher, Academic]
 
 category: "Course｜NTU Crypto"
 date: 2023-03-18

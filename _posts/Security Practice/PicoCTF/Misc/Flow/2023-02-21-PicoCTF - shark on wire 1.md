@@ -1,6 +1,6 @@
 ---
 title: PicoCTF - shark on wire 1
-tags: [PicoCTF, CTF, Misc]
+tags: [PicoCTF, CTF, Misc, Write Up, Network Forensics, Practice]
 
 category: "Security Practice｜PicoCTF｜Misc｜Flow"
 date: 2023-02-21

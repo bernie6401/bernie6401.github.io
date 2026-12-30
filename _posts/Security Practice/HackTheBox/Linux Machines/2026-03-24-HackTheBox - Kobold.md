@@ -3,7 +3,7 @@ layout: post
 title: "HackTheBox - Kobold"
 date: 2026-03-24
 category: "Security Practice｜HackTheBox｜Linux Machines"
-tags: [HackTheBox, CTF, Linux]
+tags: [HackTheBox, CTF, Linux, Write Up, Penetration Testing, Practice]
 draft: false
 toc: true
 comments: true

@@ -1,6 +1,6 @@
 ---
 title: Cryptography Lec 4(Information Theory) - Notes
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Information Theory, Academic]
 
 category: "Course｜NTU Crypto"
 date: 2023-04-20

@@ -1,6 +1,6 @@
 ---
 title: "如何使用Hugo+Github架設網站"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Blog, Web Development, Hugo, Static Site Generator, Linux]
 
 category: "Tutorial｜Blog"
 date: 2025-04-02

@@ -1,6 +1,6 @@
 ---
 title: Simple Web 0x13(Lab - SSRFrog)
-tags: [NTUSTWS, CTF, Web]
+tags: [NTUSTWS, CTF, Web, information security, NTUST, Web Security, Write Up, SSRF]
 
 category: "Security Course｜NTUST WS｜SSRF"
 date: 2023-02-09

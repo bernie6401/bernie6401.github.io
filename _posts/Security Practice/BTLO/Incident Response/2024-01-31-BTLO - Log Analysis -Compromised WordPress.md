@@ -1,6 +1,6 @@
 ---
 title: BTLO - Log Analysis -Compromised WordPress
-tags: [BTLO, Incident Response]
+tags: [BTLO, Incident Response, Write Up, Blue Team, DFIR, Linux]
 
 category: "Security Practice｜BTLO｜Incident Response"
 date: 2024-01-31

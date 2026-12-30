@@ -1,6 +1,6 @@
 ---
 title: Cryptography and Network Security - Final Project
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Network Security, Final Project, Privacy Preserving]
 
 category: "Course｜NTU CNS"
 date: 2023-06-18

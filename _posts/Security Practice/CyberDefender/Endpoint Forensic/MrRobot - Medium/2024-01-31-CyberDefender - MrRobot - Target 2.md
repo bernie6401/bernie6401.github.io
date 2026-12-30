@@ -1,6 +1,6 @@
 ---
 title: CyberDefender - MrRobot - Target 2
-tags: [NTUSTISC, CyberDefender, Endpoint Forensics]
+tags: [NTUSTISC, CyberDefender, Endpoint Forensics, Write Up, Blue Team, DFIR, Windows Forensics, Linux]
 
 category: "Security Practice｜CyberDefender｜Endpoint Forensic｜MrRobot - Medium"
 date: 2024-01-31

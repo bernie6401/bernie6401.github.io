@@ -1,6 +1,6 @@
 ---
 title: Simple Web - 0x02(Lab - Whois Tool)
-tags: [CTF, Web, eductf]
+tags: [CTF, Web, eductf, information security, NTU, Web Security, Write Up]
 
 category: "Security Course｜NTU CS｜Web 2022"
 date: 2023-02-13

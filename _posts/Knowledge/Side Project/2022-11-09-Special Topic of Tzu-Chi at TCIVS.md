@@ -1,6 +1,6 @@
 ---
 title: Special Topic of Tzu-Chi at TCIVS
-tags: [Side Project, Special Topic, TCIVS]
+tags: [Side Project, Special Topic, TCIVS, Programming, Learning, Study Notes]
 
 category: "Knowledge｜Side Project"
 date: 2022-11-09

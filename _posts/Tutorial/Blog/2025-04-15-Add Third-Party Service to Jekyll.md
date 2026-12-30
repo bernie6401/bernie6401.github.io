@@ -3,7 +3,7 @@ layout: post
 title: "Add Third-Party Service to Jekyll"
 date: 2025-04-15
 category: "Tutorial｜Blog"
-tags: [Tutorial]
+tags: [Tutorial, 教學, Blog, Web Development, Jekyll, GitHub Pages]
 draft: false
 toc: true
 comments: true

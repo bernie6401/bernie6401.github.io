@@ -1,6 +1,6 @@
 ---
 title: NTU Compiler Technology Previous Exam 2019 Spring
-tags: [NTU_CT, NTU]
+tags: [NTU_CT, NTU, 課程筆記, Compiler, Exam Preparation]
 
 category: "Course｜NTU CT"
 date: 2022-12-17

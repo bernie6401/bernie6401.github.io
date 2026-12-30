@@ -1,6 +1,6 @@
 ---
 title: Cryptography Lec 1(Overview) - Notes
-tags: [Cryptography, NTU]
+tags: [Cryptography, NTU, 課程筆記, Academic, Study Notes]
 
 category: "Course｜NTU Crypto"
 date: 2023-03-20

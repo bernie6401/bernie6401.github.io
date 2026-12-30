@@ -1,6 +1,6 @@
 ---
 title: CrewCTF - OhPHP
-tags: [CTF, CrewCTF, Reverse]
+tags: [CTF, CrewCTF, Reverse, Write Up, Reverse Engineering, Practice]
 
 category: "Security Practice｜CrewCTF｜Reverse"
 date: 2023-07-12

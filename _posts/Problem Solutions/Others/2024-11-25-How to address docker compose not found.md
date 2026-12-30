@@ -1,6 +1,6 @@
 ---
 title: "How to address docker compose not found"
-tags: [problem solution]
+tags: [problem solution, Troubleshooting, Docker, Debug]
 
 category: "Problem Solutions｜Others"
 date: 2024-11-25
