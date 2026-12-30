@@ -83,5 +83,45 @@
   {% include _third-party/mathjax.html %}
   {% include _third-party/scroll-cookie.html %}
   {% include _third-party/exturl.html %}
+
+  <script>
+  (function() {
+    var toggle = document.getElementById('dark-mode-toggle');
+    var icon = document.getElementById('theme-icon');
+    if (!toggle || !icon) return;
+
+    function getEffectiveTheme() {
+      var saved = localStorage.getItem('theme');
+      if (saved) return saved;
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+
+    function updateIcon() {
+      var theme = getEffectiveTheme();
+      if (theme === 'dark') {
+        icon.className = 'fa fa-sun-o';
+        toggle.title = 'Switch to light mode';
+      } else {
+        icon.className = 'fa fa-moon-o';
+        toggle.title = 'Switch to dark mode';
+      }
+    }
+
+    toggle.addEventListener('click', function(e) {
+      e.preventDefault();
+      var current = getEffectiveTheme();
+      var next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      updateIcon();
+    });
+
+    updateIcon();
+
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function() {
+      if (!localStorage.getItem('theme')) updateIcon();
+    });
+  })();
+  </script>
 </body>
 </html>

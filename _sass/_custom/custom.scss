@@ -328,9 +328,80 @@ $custom-sidebar-text-dim: #7d828c;
 }
 
 // =====================================================
-// Dark Mode (follows OS prefers-color-scheme)
+// Pinned Posts (compact title-only list)
 // =====================================================
-@media (prefers-color-scheme: dark) {
+.pinned-posts {
+  margin-bottom: 20px;
+  padding: 12px 20px;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid $gray-lighter;
+  border-radius: 6px;
+  border-left: 3px solid $orange;
+
+  .pinned-posts-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: $grey-dark;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+
+    i { color: $orange; margin-right: 6px; }
+  }
+
+  .pinned-posts-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      padding: 4px 0;
+      border-bottom: 1px dashed $gainsboro;
+
+      &:last-child { border-bottom: none; }
+    }
+
+    a {
+      color: $black-light;
+      border-bottom: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.15s ease;
+
+      &:hover { color: $orange; }
+
+      i.fa-thumb-tack {
+        font-size: 11px;
+        color: $orange;
+        margin-right: 6px;
+      }
+    }
+  }
+}
+
+// =====================================================
+// Dark Mode Toggle
+// =====================================================
+.dark-mode-toggle {
+  display: inline-block;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  color: $grey-dim;
+  border: none;
+  background: none;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease;
+  vertical-align: middle;
+  line-height: 1;
+
+  &:hover { color: $orange; }
+}
+
+// =====================================================
+// Dark Mode Styles
+// =====================================================
+@mixin dark-theme {
   // --- Core colors ---
   body {
     color: #cdd6f4;
@@ -690,5 +761,45 @@ $custom-sidebar-text-dim: #7d828c;
   // --- Pin icon color ---
   .post-sticky-flag {
     color: #f9e2af;
+  }
+
+  // --- Pinned posts block ---
+  .pinned-posts {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: #45475a;
+    border-left-color: #cba6f7;
+
+    .pinned-posts-title {
+      color: #a6adc8;
+      i { color: #cba6f7; }
+    }
+
+    .pinned-posts-list {
+      li { border-bottom-color: #313244; }
+
+      a {
+        color: #cdd6f4;
+        &:hover { color: #cba6f7; }
+        i.fa-thumb-tack { color: #cba6f7; }
+      }
+    }
+  }
+
+  // --- Dark mode toggle icon ---
+  .dark-mode-toggle {
+    color: #a6adc8;
+    &:hover { color: #f9e2af; }
+  }
+}
+
+// Apply dark theme via data attribute (manual toggle)
+[data-theme="dark"] {
+  @include dark-theme;
+}
+
+// Apply dark theme via OS preference when no manual choice
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    @include dark-theme;
   }
 }

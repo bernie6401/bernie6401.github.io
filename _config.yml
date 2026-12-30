@@ -285,10 +285,9 @@ sidebar:
 # Use the exact post title, e.g.:
 #   - "NTU CNS Final Project Proposal"
 #   - "How to Build a Blog"
-pinned_posts: [
-  "Pentest-Windows Cheat Sheet",
-  "Web-Cheat-Sheet"
-]
+pinned_posts:
+  - "Pentest-Windows Cheat Sheet"
+  - "Web Cheat Sheet"
 
 # ---------------------------------------------------------------
 # Post Settings
