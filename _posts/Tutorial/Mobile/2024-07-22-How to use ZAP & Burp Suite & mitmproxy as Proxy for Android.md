@@ -1,8 +1,8 @@
 ---
 title: "How to use ZAP/Burp Suite/mitmproxy as Proxy for Android"
-tags: [Tutorial, 教學, Linux, Step-by-Step]
+tags: [Tutorial, 教學, Linux, Step-by-Step, Mobile Security, Android]
 
-category: "Tutorial｜Others"
+category: "Tutorial｜Mobile"
 date: 2024-07-22
 ---
 
